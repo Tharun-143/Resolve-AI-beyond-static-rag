@@ -1,0 +1,48 @@
+{
+  "status": "CONTROLLED_MONITOR_POLICY_COMPARISON",
+  "policies": {
+    "no_monitoring": "Never observes or alarms",
+    "simple_fixed_threshold": "JS > 0.05, support >= 20, persistence 1; illustrative fixed rule",
+    "historically_calibrated": "Maximum supported annual JS divergence in calibration years; strict greater-than alarm, persistence 2"
+  },
+  "results": {
+    "no_monitoring": {
+      "statuses": {
+        "2025": "NO_MONITOR",
+        "2026": "NO_MONITOR",
+        "injected_1": "NO_MONITOR",
+        "injected_2": "NO_MONITOR"
+      },
+      "alarms_before_injection": 0,
+      "known_injection_detected": false,
+      "detection_delay_windows_after_first_injection": null
+    },
+    "simple_fixed_threshold": {
+      "statuses": {
+        "2025": "DISTRIBUTION_ALARM",
+        "2026": "NORMAL",
+        "injected_1": "DISTRIBUTION_ALARM",
+        "injected_2": "DISTRIBUTION_ALARM"
+      },
+      "alarms_before_injection": 1,
+      "known_injection_detected": true,
+      "detection_delay_windows_after_first_injection": 0
+    },
+    "historically_calibrated": {
+      "statuses": {
+        "2025": "NORMAL",
+        "2026": "NORMAL",
+        "injected_1": "WATCH",
+        "injected_2": "DISTRIBUTION_ALARM"
+      },
+      "alarms_before_injection": 0,
+      "known_injection_detected": true,
+      "detection_delay_windows_after_first_injection": 1
+    }
+  },
+  "provenance": {
+    "descriptive_sha256": "3ff827f2ae4935e43229ad48ef857db0ce17e783ef54ab45e04ad214886595b7",
+    "calibrated_sha256": "6bd43a801d3b085b665538e26ce439c24ad8f5ed301596b8ebb38e5405c341ff"
+  },
+  "limitation": "Two observed windows and two artificial shifted windows. Alarm counts here are not population false-alarm rates; the fixed 0.05 rule is illustrative."
+}

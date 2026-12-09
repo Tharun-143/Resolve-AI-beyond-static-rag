@@ -1,0 +1,239 @@
+{
+  "status": "REVIEWED_QUERY_EVALUATION",
+  "n_scored": 12,
+  "n_unsure": 0,
+  "n_answerable": 3,
+  "n_unanswerable": 9,
+  "mean_recall_at_3": 1.0,
+  "mean_reciprocal_rank": 1.0,
+  "mean_precision_at_returned_on_answerable": 0.6666666666666666,
+  "unanswerable_abstention_rate": 0.8888888888888888,
+  "false_citation_count": 1,
+  "exact_field_claim_support_rate": 1.0,
+  "citation_identity_rate": 1.0,
+  "no_retrieval_baseline": {
+    "mean_recall_at_3": 0,
+    "unanswerable_abstention_rate": 1
+  },
+  "rows": [
+    {
+      "id": "R01",
+      "status": "SCORED",
+      "answerable": false,
+      "expected_ids": [],
+      "retrieved_ids": [
+        "17011",
+        "16266"
+      ],
+      "recall_at_3": null,
+      "precision_at_returned": 0.0,
+      "first_relevant_rank": null,
+      "correct_abstention": false,
+      "false_citation": true,
+      "claim_count": 6,
+      "exact_field_supported_claim_count": 6,
+      "citation_count": 2,
+      "correct_citation_identity_count": 2
+    },
+    {
+      "id": "R02",
+      "status": "SCORED",
+      "answerable": true,
+      "expected_ids": [
+        "16266",
+        "17011"
+      ],
+      "retrieved_ids": [
+        "17011",
+        "16266"
+      ],
+      "recall_at_3": 1.0,
+      "precision_at_returned": 1.0,
+      "first_relevant_rank": 1,
+      "correct_abstention": false,
+      "false_citation": false,
+      "claim_count": 6,
+      "exact_field_supported_claim_count": 6,
+      "citation_count": 2,
+      "correct_citation_identity_count": 2
+    },
+    {
+      "id": "R03",
+      "status": "SCORED",
+      "answerable": true,
+      "expected_ids": [
+        "17011"
+      ],
+      "retrieved_ids": [
+        "17011",
+        "16266"
+      ],
+      "recall_at_3": 1.0,
+      "precision_at_returned": 0.5,
+      "first_relevant_rank": 1,
+      "correct_abstention": false,
+      "false_citation": false,
+      "claim_count": 6,
+      "exact_field_supported_claim_count": 6,
+      "citation_count": 2,
+      "correct_citation_identity_count": 2
+    },
+    {
+      "id": "R04",
+      "status": "SCORED",
+      "answerable": true,
+      "expected_ids": [
+        "17011"
+      ],
+      "retrieved_ids": [
+        "17011",
+        "16266"
+      ],
+      "recall_at_3": 1.0,
+      "precision_at_returned": 0.5,
+      "first_relevant_rank": 1,
+      "correct_abstention": false,
+      "false_citation": false,
+      "claim_count": 6,
+      "exact_field_supported_claim_count": 6,
+      "citation_count": 2,
+      "correct_citation_identity_count": 2
+    },
+    {
+      "id": "R05",
+      "status": "SCORED",
+      "answerable": false,
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "recall_at_3": null,
+      "precision_at_returned": null,
+      "first_relevant_rank": null,
+      "correct_abstention": true,
+      "false_citation": false,
+      "claim_count": 0,
+      "exact_field_supported_claim_count": 0,
+      "citation_count": 0,
+      "correct_citation_identity_count": 0
+    },
+    {
+      "id": "R06",
+      "status": "SCORED",
+      "answerable": false,
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "recall_at_3": null,
+      "precision_at_returned": null,
+      "first_relevant_rank": null,
+      "correct_abstention": true,
+      "false_citation": false,
+      "claim_count": 0,
+      "exact_field_supported_claim_count": 0,
+      "citation_count": 0,
+      "correct_citation_identity_count": 0
+    },
+    {
+      "id": "R07",
+      "status": "SCORED",
+      "answerable": false,
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "recall_at_3": null,
+      "precision_at_returned": null,
+      "first_relevant_rank": null,
+      "correct_abstention": true,
+      "false_citation": false,
+      "claim_count": 0,
+      "exact_field_supported_claim_count": 0,
+      "citation_count": 0,
+      "correct_citation_identity_count": 0
+    },
+    {
+      "id": "R08",
+      "status": "SCORED",
+      "answerable": false,
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "recall_at_3": null,
+      "precision_at_returned": null,
+      "first_relevant_rank": null,
+      "correct_abstention": true,
+      "false_citation": false,
+      "claim_count": 0,
+      "exact_field_supported_claim_count": 0,
+      "citation_count": 0,
+      "correct_citation_identity_count": 0
+    },
+    {
+      "id": "R09",
+      "status": "SCORED",
+      "answerable": false,
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "recall_at_3": null,
+      "precision_at_returned": null,
+      "first_relevant_rank": null,
+      "correct_abstention": true,
+      "false_citation": false,
+      "claim_count": 0,
+      "exact_field_supported_claim_count": 0,
+      "citation_count": 0,
+      "correct_citation_identity_count": 0
+    },
+    {
+      "id": "R10",
+      "status": "SCORED",
+      "answerable": false,
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "recall_at_3": null,
+      "precision_at_returned": null,
+      "first_relevant_rank": null,
+      "correct_abstention": true,
+      "false_citation": false,
+      "claim_count": 0,
+      "exact_field_supported_claim_count": 0,
+      "citation_count": 0,
+      "correct_citation_identity_count": 0
+    },
+    {
+      "id": "R11",
+      "status": "SCORED",
+      "answerable": false,
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "recall_at_3": null,
+      "precision_at_returned": null,
+      "first_relevant_rank": null,
+      "correct_abstention": true,
+      "false_citation": false,
+      "claim_count": 0,
+      "exact_field_supported_claim_count": 0,
+      "citation_count": 0,
+      "correct_citation_identity_count": 0
+    },
+    {
+      "id": "R12",
+      "status": "SCORED",
+      "answerable": false,
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "recall_at_3": null,
+      "precision_at_returned": null,
+      "first_relevant_rank": null,
+      "correct_abstention": true,
+      "false_citation": false,
+      "claim_count": 0,
+      "exact_field_supported_claim_count": 0,
+      "citation_count": 0,
+      "correct_citation_identity_count": 0
+    }
+  ],
+  "limitation": "Small single-reviewer challenge set over two clear handset notices; not a general RAG quality estimate.",
+  "provenance": {
+    "source_sha256": "0b569841cc3c30f4744dc5afd01fde1fdb71788db8862f57eef7b18a2f665164",
+    "queue_sha256": "a9fe1e6d94d58f89e7fb8dafb6d3d69065073b76262821d7ba6f3a87f02ec275",
+    "protocol_sha256": "8a050c2fdf76fe36e32325b3c3b087daffa783c3db999a4c1e8383b408ef0045",
+    "answers_sha256": "8ec4054cf5b51f58d7fc5449c0d61a594aed8308d40663ca58a588ed736dae35",
+    "reviewer": "Tharun A"
+  }
+}

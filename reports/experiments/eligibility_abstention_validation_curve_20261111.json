@@ -1,0 +1,53 @@
+{
+  "status": "EXPLORATORY_VALIDATION_ABSTENTION_CURVE",
+  "selected_test_policy": "Abstain only when both cosine scores are zero; no margin threshold was promoted",
+  "validation_n": 19,
+  "curve": [
+    {
+      "margin_threshold": 0.0,
+      "covered": 19,
+      "abstained": 0,
+      "coverage": 1.0,
+      "accuracy_on_covered": 0.631578947368421,
+      "macro_f1_counting_abstentions_as_errors": 0.5907692307692308
+    },
+    {
+      "margin_threshold": 0.01,
+      "covered": 14,
+      "abstained": 5,
+      "coverage": 0.7368421052631579,
+      "accuracy_on_covered": 0.7142857142857143,
+      "macro_f1_counting_abstentions_as_errors": 0.6043478260869566
+    },
+    {
+      "margin_threshold": 0.02,
+      "covered": 11,
+      "abstained": 8,
+      "coverage": 0.5789473684210527,
+      "accuracy_on_covered": 0.8181818181818182,
+      "macro_f1_counting_abstentions_as_errors": 0.619047619047619
+    },
+    {
+      "margin_threshold": 0.04,
+      "covered": 4,
+      "abstained": 15,
+      "coverage": 0.21052631578947367,
+      "accuracy_on_covered": 0.75,
+      "macro_f1_counting_abstentions_as_errors": 0.34821428571428575
+    },
+    {
+      "margin_threshold": 0.06,
+      "covered": 2,
+      "abstained": 17,
+      "coverage": 0.10526315789473684,
+      "accuracy_on_covered": 1.0,
+      "macro_f1_counting_abstentions_as_errors": 0.23333333333333334
+    }
+  ],
+  "provenance": {
+    "split_sha256": "864e1845f7b5fe2628a9542bcd376ba90343f25ecda8bafebb3f2c213b2fa42f",
+    "artifact_sha256": "628a71c5751026b28a62c10f523186edf3e2fb6b40c6cc3f0d4befb2b35ceb3c",
+    "source_zip_sha256": "fa6efdea86eb037b13cdcbd2f266f6d261819ad82782c9ac0f408bc32a088812"
+  },
+  "limitation": "Only 19 selected validation cases; post hoc exploratory thresholds. No test-set tuning or calibrated probability claim."
+}

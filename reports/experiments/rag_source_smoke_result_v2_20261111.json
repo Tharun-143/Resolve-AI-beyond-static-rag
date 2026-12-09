@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "id": "note7_fire",
+      "pass": true,
+      "status": "OFFICIAL_NOTICE_CANDIDATES_REQUIRE_PRODUCT_REVIEW",
+      "returned_recall_ids": [
+        "16266",
+        "17011"
+      ],
+      "exact_source_field_claims": true
+    },
+    {
+      "id": "note7_overheat",
+      "pass": true,
+      "status": "OFFICIAL_NOTICE_CANDIDATES_REQUIRE_PRODUCT_REVIEW",
+      "returned_recall_ids": [
+        "16266",
+        "17011"
+      ],
+      "exact_source_field_claims": true
+    },
+    {
+      "id": "unmatched_model",
+      "pass": true,
+      "status": "ABSTAIN_NO_EXACT_PRODUCT_MATCH",
+      "returned_recall_ids": [],
+      "exact_source_field_claims": true
+    },
+    {
+      "id": "missing_model",
+      "pass": true,
+      "status": "ABSTAIN_NO_USABLE_MODEL_IDENTIFIER",
+      "returned_recall_ids": [],
+      "exact_source_field_claims": true
+    },
+    {
+      "id": "historical_cutoff",
+      "pass": true,
+      "status": "ABSTAIN_NO_EXACT_PRODUCT_MATCH",
+      "returned_recall_ids": [],
+      "exact_source_field_claims": true
+    },
+    {
+      "id": "injected_query",
+      "pass": true,
+      "status": "OFFICIAL_NOTICE_CANDIDATES_REQUIRE_PRODUCT_REVIEW",
+      "returned_recall_ids": [
+        "16266",
+        "17011"
+      ],
+      "exact_source_field_claims": true
+    }
+  ],
+  "case_count": 6,
+  "source_sha256": "0b569841cc3c30f4744dc5afd01fde1fdb71788db8862f57eef7b18a2f665164",
+  "case_set_sha256": "867898b43a26289cd4e0767f158a21a1c7e6fa4a0162bfb88ef92ad53d743e78",
+  "limitation": "Source-derived smoke cases check implementation behavior; they are not an independent relevance or answer-quality evaluation."
+}

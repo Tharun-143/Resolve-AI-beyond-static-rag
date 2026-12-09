@@ -1,0 +1,87 @@
+{
+  "phase": "FINAL_TEST",
+  "split_status": "FROZEN",
+  "train_rows": 62,
+  "evaluation_rows": 35,
+  "evaluation_partition": "test",
+  "missing_train_text": 0,
+  "missing_evaluation_text": 0,
+  "train_class_counts": {
+    "smartphone": 25,
+    "not_smartphone": 37
+  },
+  "evaluation_class_counts": {
+    "not_smartphone": 13,
+    "smartphone": 22
+  },
+  "majority": {
+    "macro_f1": 0.2708333333333333,
+    "accuracy": 0.37142857142857144,
+    "coverage": 1.0,
+    "by_class": {
+      "smartphone": {
+        "support": 22,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "not_smartphone": {
+        "support": 13,
+        "precision": 0.37142857142857144,
+        "recall": 1.0,
+        "f1": 0.5416666666666666
+      }
+    },
+    "n": 35
+  },
+  "tfidf_centroid": {
+    "macro_f1": 0.7939444911690496,
+    "accuracy": 0.8,
+    "coverage": 1.0,
+    "by_class": {
+      "smartphone": {
+        "support": 22,
+        "precision": 0.8947368421052632,
+        "recall": 0.7727272727272727,
+        "f1": 0.8292682926829269
+      },
+      "not_smartphone": {
+        "support": 13,
+        "precision": 0.6875,
+        "recall": 0.8461538461538461,
+        "f1": 0.7586206896551724
+      }
+    },
+    "n": 35
+  },
+  "privacy_note": "Aggregate metrics only; original narratives are not written to this report.",
+  "tfidf_logistic": {
+    "macro_f1": 0.2708333333333333,
+    "accuracy": 0.37142857142857144,
+    "coverage": 1.0,
+    "by_class": {
+      "smartphone": {
+        "support": 22,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "not_smartphone": {
+        "support": 13,
+        "precision": 0.37142857142857144,
+        "recall": 1.0,
+        "f1": 0.5416666666666666
+      }
+    },
+    "n": 35,
+    "l2": 0.1,
+    "decision_threshold": 0.5,
+    "brier_score": 0.278617408973932,
+    "prediction_ms_per_record": 0.15769715287855693,
+    "probability_note": "Model scores are not independently calibrated; Brier score is exploratory on this small challenge sample."
+  },
+  "provenance": {
+    "split_sha256": "864e1845f7b5fe2628a9542bcd376ba90343f25ecda8bafebb3f2c213b2fa42f",
+    "source_zip_sha256": "fa6efdea86eb037b13cdcbd2f266f6d261819ad82782c9ac0f408bc32a088812"
+  }
+}

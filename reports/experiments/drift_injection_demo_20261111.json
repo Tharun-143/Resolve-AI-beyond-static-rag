@@ -1,0 +1,43 @@
+{
+  "status": "CONTROLLED_DRIFT_INJECTION_DEMO",
+  "fault": "Two artificial 60-record windows concentrated in one candidate stratum",
+  "windows": [
+    {
+      "window": "2025",
+      "injected": false,
+      "support": 60,
+      "status": "NORMAL",
+      "statistic": 0.055167
+    },
+    {
+      "window": "2026",
+      "injected": false,
+      "support": 126,
+      "status": "NORMAL",
+      "statistic": 0.020755
+    },
+    {
+      "window": "injected_1",
+      "injected": true,
+      "support": 60,
+      "status": "WATCH",
+      "statistic": 0.676567
+    },
+    {
+      "window": "injected_2",
+      "injected": true,
+      "support": 60,
+      "status": "DISTRIBUTION_ALARM",
+      "statistic": 0.676567
+    }
+  ],
+  "observed_false_alarms_before_injection": 0,
+  "observed_real_windows_before_injection": 2,
+  "known_injection_detected": true,
+  "detection_delay_windows_after_first_injection": 1,
+  "provenance": {
+    "descriptive_sha256": "3ff827f2ae4935e43229ad48ef857db0ce17e783ef54ab45e04ad214886595b7",
+    "calibrated_sha256": "6bd43a801d3b085b665538e26ce439c24ad8f5ed301596b8ebb38e5405c341ff"
+  },
+  "limitation": "Artificial input-mix fault only. Zero alarms in two observed windows is not an estimated false-alarm rate. Detection does not establish concept drift or quality loss."
+}

@@ -1,0 +1,14 @@
+{
+  "status": "USER_REVIEWED",
+  "reviewer": "Tharun A",
+  "reviewed_at_date": "2026-11-11",
+  "queue_sha256": "02a5b0f758ab4d2aa471dbbe0b4cc9dc3ba22cdbda15c4d37e5be9a42ec91d12",
+  "answers": {
+    "N01": "pixel_7a",
+    "N02": "pixel_6a",
+    "N03": "iphone_14_plus",
+    "N04": "NONE",
+    "N05": "NONE",
+    "N06": "NONE"
+  }
+}

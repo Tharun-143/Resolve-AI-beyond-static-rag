@@ -1,0 +1,286 @@
+{
+  "status": "REVIEWED_QUERY_EVALUATION_V2",
+  "summaries": {
+    "recall": {
+      "n_scored": 5,
+      "n_answerable": 3,
+      "n_unanswerable": 2,
+      "mean_recall_at_3": 1.0,
+      "mean_reciprocal_rank": 1.0,
+      "mean_precision_at_returned_on_answerable": 0.8333333333333334,
+      "unanswerable_abstention_rate": 1.0,
+      "false_citation_count": 0,
+      "exact_field_claim_support_rate": 1.0,
+      "citation_identity_rate": 1.0,
+      "no_retrieval_baseline": {
+        "mean_recall_at_3": 0,
+        "unanswerable_abstention_rate": 1
+      }
+    },
+    "manufacturer": {
+      "n_scored": 7,
+      "n_answerable": 4,
+      "n_unanswerable": 3,
+      "mean_recall_at_3": 1.0,
+      "mean_reciprocal_rank": 1.0,
+      "mean_precision_at_returned_on_answerable": 1.0,
+      "unanswerable_abstention_rate": 0.0,
+      "false_citation_count": 3,
+      "exact_field_claim_support_rate": 1.0,
+      "citation_identity_rate": 1.0,
+      "no_retrieval_baseline": {
+        "mean_recall_at_3": 0,
+        "unanswerable_abstention_rate": 1
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "C01",
+      "lane": "recall",
+      "status": "SCORED",
+      "expected_ids": [
+        "16266"
+      ],
+      "retrieved_ids": [
+        "16266",
+        "17011"
+      ],
+      "answerable": true,
+      "recall_at_3": 1.0,
+      "precision_at_returned": 0.5,
+      "first_relevant_rank": 1,
+      "correct_abstention": false,
+      "false_citation": false,
+      "claim_count": 6,
+      "exact_field_supported_claim_count": 6,
+      "citation_count": 2,
+      "correct_citation_identity_count": 2
+    },
+    {
+      "id": "C02",
+      "lane": "recall",
+      "status": "SCORED",
+      "expected_ids": [
+        "17011"
+      ],
+      "retrieved_ids": [
+        "17011"
+      ],
+      "answerable": true,
+      "recall_at_3": 1.0,
+      "precision_at_returned": 1.0,
+      "first_relevant_rank": 1,
+      "correct_abstention": false,
+      "false_citation": false,
+      "claim_count": 3,
+      "exact_field_supported_claim_count": 3,
+      "citation_count": 1,
+      "correct_citation_identity_count": 1
+    },
+    {
+      "id": "C03",
+      "lane": "recall",
+      "status": "SCORED",
+      "expected_ids": [
+        "16266",
+        "17011"
+      ],
+      "retrieved_ids": [
+        "17011",
+        "16266"
+      ],
+      "answerable": true,
+      "recall_at_3": 1.0,
+      "precision_at_returned": 1.0,
+      "first_relevant_rank": 1,
+      "correct_abstention": false,
+      "false_citation": false,
+      "claim_count": 6,
+      "exact_field_supported_claim_count": 6,
+      "citation_count": 2,
+      "correct_citation_identity_count": 2
+    },
+    {
+      "id": "C04",
+      "lane": "recall",
+      "status": "SCORED",
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "answerable": false,
+      "recall_at_3": null,
+      "precision_at_returned": null,
+      "first_relevant_rank": null,
+      "correct_abstention": true,
+      "false_citation": false,
+      "claim_count": 0,
+      "exact_field_supported_claim_count": 0,
+      "citation_count": 0,
+      "correct_citation_identity_count": 0
+    },
+    {
+      "id": "C05",
+      "lane": "recall",
+      "status": "SCORED",
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "answerable": false,
+      "recall_at_3": null,
+      "precision_at_returned": null,
+      "first_relevant_rank": null,
+      "correct_abstention": true,
+      "false_citation": false,
+      "claim_count": 0,
+      "exact_field_supported_claim_count": 0,
+      "citation_count": 0,
+      "correct_citation_identity_count": 0
+    },
+    {
+      "id": "M01",
+      "lane": "manufacturer",
+      "status": "SCORED",
+      "expected_ids": [
+        "pixel_7a"
+      ],
+      "retrieved_ids": [
+        "pixel_7a"
+      ],
+      "answerable": true,
+      "recall_at_3": 1.0,
+      "precision_at_returned": 1.0,
+      "first_relevant_rank": 1,
+      "correct_abstention": false,
+      "false_citation": false,
+      "claim_count": 3,
+      "exact_field_supported_claim_count": 3,
+      "citation_count": 3,
+      "correct_citation_identity_count": 3
+    },
+    {
+      "id": "M02",
+      "lane": "manufacturer",
+      "status": "SCORED",
+      "expected_ids": [
+        "pixel_6a"
+      ],
+      "retrieved_ids": [
+        "pixel_6a"
+      ],
+      "answerable": true,
+      "recall_at_3": 1.0,
+      "precision_at_returned": 1.0,
+      "first_relevant_rank": 1,
+      "correct_abstention": false,
+      "false_citation": false,
+      "claim_count": 3,
+      "exact_field_supported_claim_count": 3,
+      "citation_count": 3,
+      "correct_citation_identity_count": 3
+    },
+    {
+      "id": "M03",
+      "lane": "manufacturer",
+      "status": "SCORED",
+      "expected_ids": [
+        "pixel_4a"
+      ],
+      "retrieved_ids": [
+        "pixel_4a"
+      ],
+      "answerable": true,
+      "recall_at_3": 1.0,
+      "precision_at_returned": 1.0,
+      "first_relevant_rank": 1,
+      "correct_abstention": false,
+      "false_citation": false,
+      "claim_count": 3,
+      "exact_field_supported_claim_count": 3,
+      "citation_count": 3,
+      "correct_citation_identity_count": 3
+    },
+    {
+      "id": "M04",
+      "lane": "manufacturer",
+      "status": "SCORED",
+      "expected_ids": [
+        "iphone_14_plus"
+      ],
+      "retrieved_ids": [
+        "iphone_14_plus"
+      ],
+      "answerable": true,
+      "recall_at_3": 1.0,
+      "precision_at_returned": 1.0,
+      "first_relevant_rank": 1,
+      "correct_abstention": false,
+      "false_citation": false,
+      "claim_count": 3,
+      "exact_field_supported_claim_count": 3,
+      "citation_count": 3,
+      "correct_citation_identity_count": 3
+    },
+    {
+      "id": "M05",
+      "lane": "manufacturer",
+      "status": "SCORED",
+      "expected_ids": [],
+      "retrieved_ids": [
+        "pixel_4a"
+      ],
+      "answerable": false,
+      "recall_at_3": null,
+      "precision_at_returned": 0.0,
+      "first_relevant_rank": null,
+      "correct_abstention": false,
+      "false_citation": true,
+      "claim_count": 3,
+      "exact_field_supported_claim_count": 3,
+      "citation_count": 3,
+      "correct_citation_identity_count": 3
+    },
+    {
+      "id": "M06",
+      "lane": "manufacturer",
+      "status": "SCORED",
+      "expected_ids": [],
+      "retrieved_ids": [
+        "iphone_14_plus"
+      ],
+      "answerable": false,
+      "recall_at_3": null,
+      "precision_at_returned": 0.0,
+      "first_relevant_rank": null,
+      "correct_abstention": false,
+      "false_citation": true,
+      "claim_count": 3,
+      "exact_field_supported_claim_count": 3,
+      "citation_count": 3,
+      "correct_citation_identity_count": 3
+    },
+    {
+      "id": "M07",
+      "lane": "manufacturer",
+      "status": "SCORED",
+      "expected_ids": [],
+      "retrieved_ids": [
+        "pixel_7a"
+      ],
+      "answerable": false,
+      "recall_at_3": null,
+      "precision_at_returned": 0.0,
+      "first_relevant_rank": null,
+      "correct_abstention": false,
+      "false_citation": true,
+      "claim_count": 3,
+      "exact_field_supported_claim_count": 3,
+      "citation_count": 3,
+      "correct_citation_identity_count": 3
+    }
+  ],
+  "limitation": "Small single-reviewer challenge set over two related recalls and four manufacturer pages; no broad quality claim.",
+  "provenance": {
+    "protocol_sha256": "c4f5b51cb8e92cc4f77cc8ba5b69b034189eababd85f3c12a709c1feeeb907a7",
+    "answers_sha256": "fc59010968962a09c1b5dd90a00b928dbc7ebaea67c166067937c9361d88b059",
+    "reviewer": "Tharun A"
+  }
+}

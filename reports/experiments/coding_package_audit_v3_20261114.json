@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "checks": {
+    "all_result_input_hashes_match": true,
+    "table_hash_matches": true,
+    "figure_hashes_and_links_match": true,
+    "reviewed_retrieval_counts_match_table": true,
+    "reviewed_source_field_and_citation_identity": true,
+    "usefulness_review_limit_disclosed": true,
+    "recovery_count_matches_dashboard": true,
+    "official_recall_identity": true,
+    "official_program_identity": true,
+    "local_demo_passed": true
+  },
+  "limitations": "Checks saved results and two live source examples; the small, selected human review sets do not establish general performance."
+}

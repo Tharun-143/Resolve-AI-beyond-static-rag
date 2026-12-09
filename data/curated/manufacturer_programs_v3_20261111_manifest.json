@@ -1,0 +1,18 @@
+{
+  "status": "EXTRACTED_SOURCE_FIELDS",
+  "document_count": 4,
+  "chunk_counts": {
+    "pixel_7a": 48,
+    "pixel_6a": 46,
+    "pixel_4a": 27,
+    "iphone_14_plus": 16
+  },
+  "source_sha256": {
+    "pixel_7a": "4b1ba3294c8d4fdef724ebb1319c01b2099e5b477627b9fc832b41857c6e45a7",
+    "pixel_6a": "9092d93a56882fdc95339d1d0495f1307a8b690715f8dc40cbe03a7b96cdeaa3",
+    "pixel_4a": "dd6a6649e25892132b09af175ac3f6f5175843285950b9e20137471b67667aa1",
+    "iphone_14_plus": "f8de7187ac7e4758338bf7c4b86196b8c1e22e72047457be176da7c59f457ac2"
+  },
+  "index_sha256": "04c4b0effe241bb4bd1b21bdecf32c3fa7214f2d19f5aa8ac214a0e52a25bf26",
+  "limitation": "Manufacturer service pages are not CPSC recalls; device eligibility requires official registration or inspection."
+}

@@ -1,0 +1,17 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": 200
+    }
+  ],
+  "byte_count": 169976,
+  "content_type": "application/json; charset=utf-8",
+  "filename": "recalls.json",
+  "final_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&ProductName=phone",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-10-26T17:42:41.745007+00:00",
+  "sha256": "0b569841cc3c30f4744dc5afd01fde1fdb71788db8862f57eef7b18a2f665164",
+  "status": "DOWNLOADED",
+  "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&ProductName=phone"
+}

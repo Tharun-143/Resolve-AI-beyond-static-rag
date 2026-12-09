@@ -1,0 +1,208 @@
+{
+  "status": "SCREENED_CANDIDATE_MIX_REPLAY",
+  "reference_end_year": 2015,
+  "reference_records": 297,
+  "reference_counts": {
+    "incident_only_keyword": 88,
+    "product_keyword_other_type": 25,
+    "product_keyword_telephone_type": 139,
+    "telephone_type_without_keyword": 45
+  },
+  "min_window_records": 20,
+  "windows": [
+    {
+      "year": 2011,
+      "screened_records": 27,
+      "stratum_counts": {
+        "incident_only_keyword": 11,
+        "product_keyword_other_type": 4,
+        "product_keyword_telephone_type": 8,
+        "telephone_type_without_keyword": 4
+      },
+      "js_divergence_bits": null,
+      "status": "REFERENCE_OR_INSUFFICIENT_SUPPORT"
+    },
+    {
+      "year": 2012,
+      "screened_records": 41,
+      "stratum_counts": {
+        "incident_only_keyword": 15,
+        "product_keyword_other_type": 6,
+        "product_keyword_telephone_type": 18,
+        "telephone_type_without_keyword": 2
+      },
+      "js_divergence_bits": null,
+      "status": "REFERENCE_OR_INSUFFICIENT_SUPPORT"
+    },
+    {
+      "year": 2013,
+      "screened_records": 82,
+      "stratum_counts": {
+        "incident_only_keyword": 22,
+        "product_keyword_other_type": 4,
+        "product_keyword_telephone_type": 48,
+        "telephone_type_without_keyword": 8
+      },
+      "js_divergence_bits": null,
+      "status": "REFERENCE_OR_INSUFFICIENT_SUPPORT"
+    },
+    {
+      "year": 2014,
+      "screened_records": 80,
+      "stratum_counts": {
+        "incident_only_keyword": 19,
+        "product_keyword_other_type": 7,
+        "product_keyword_telephone_type": 40,
+        "telephone_type_without_keyword": 14
+      },
+      "js_divergence_bits": null,
+      "status": "REFERENCE_OR_INSUFFICIENT_SUPPORT"
+    },
+    {
+      "year": 2015,
+      "screened_records": 67,
+      "stratum_counts": {
+        "incident_only_keyword": 21,
+        "product_keyword_other_type": 4,
+        "product_keyword_telephone_type": 25,
+        "telephone_type_without_keyword": 17
+      },
+      "js_divergence_bits": null,
+      "status": "REFERENCE_OR_INSUFFICIENT_SUPPORT"
+    },
+    {
+      "year": 2016,
+      "screened_records": 119,
+      "stratum_counts": {
+        "incident_only_keyword": 18,
+        "product_keyword_other_type": 10,
+        "product_keyword_telephone_type": 40,
+        "telephone_type_without_keyword": 51
+      },
+      "js_divergence_bits": 0.074828,
+      "status": "DESCRIPTIVE_ONLY"
+    },
+    {
+      "year": 2017,
+      "screened_records": 103,
+      "stratum_counts": {
+        "incident_only_keyword": 20,
+        "product_keyword_other_type": 17,
+        "product_keyword_telephone_type": 42,
+        "telephone_type_without_keyword": 24
+      },
+      "js_divergence_bits": 0.025137,
+      "status": "DESCRIPTIVE_ONLY"
+    },
+    {
+      "year": 2018,
+      "screened_records": 90,
+      "stratum_counts": {
+        "incident_only_keyword": 18,
+        "product_keyword_other_type": 22,
+        "product_keyword_telephone_type": 38,
+        "telephone_type_without_keyword": 12
+      },
+      "js_divergence_bits": 0.037482,
+      "status": "DESCRIPTIVE_ONLY"
+    },
+    {
+      "year": 2019,
+      "screened_records": 52,
+      "stratum_counts": {
+        "incident_only_keyword": 15,
+        "product_keyword_other_type": 7,
+        "product_keyword_telephone_type": 21,
+        "telephone_type_without_keyword": 9
+      },
+      "js_divergence_bits": 0.006492,
+      "status": "DESCRIPTIVE_ONLY"
+    },
+    {
+      "year": 2020,
+      "screened_records": 51,
+      "stratum_counts": {
+        "incident_only_keyword": 15,
+        "product_keyword_other_type": 7,
+        "product_keyword_telephone_type": 18,
+        "telephone_type_without_keyword": 11
+      },
+      "js_divergence_bits": 0.014539,
+      "status": "DESCRIPTIVE_ONLY"
+    },
+    {
+      "year": 2021,
+      "screened_records": 39,
+      "stratum_counts": {
+        "incident_only_keyword": 10,
+        "product_keyword_other_type": 7,
+        "product_keyword_telephone_type": 10,
+        "telephone_type_without_keyword": 12
+      },
+      "js_divergence_bits": 0.055918,
+      "status": "DESCRIPTIVE_ONLY"
+    },
+    {
+      "year": 2022,
+      "screened_records": 49,
+      "stratum_counts": {
+        "incident_only_keyword": 6,
+        "product_keyword_other_type": 9,
+        "product_keyword_telephone_type": 21,
+        "telephone_type_without_keyword": 13
+      },
+      "js_divergence_bits": 0.052466,
+      "status": "DESCRIPTIVE_ONLY"
+    },
+    {
+      "year": 2023,
+      "screened_records": 39,
+      "stratum_counts": {
+        "incident_only_keyword": 13,
+        "product_keyword_other_type": 7,
+        "product_keyword_telephone_type": 17,
+        "telephone_type_without_keyword": 2
+      },
+      "js_divergence_bits": 0.032588,
+      "status": "DESCRIPTIVE_ONLY"
+    },
+    {
+      "year": 2024,
+      "screened_records": 40,
+      "stratum_counts": {
+        "incident_only_keyword": 11,
+        "product_keyword_other_type": 10,
+        "product_keyword_telephone_type": 15,
+        "telephone_type_without_keyword": 4
+      },
+      "js_divergence_bits": 0.038863,
+      "status": "DESCRIPTIVE_ONLY"
+    },
+    {
+      "year": 2025,
+      "screened_records": 60,
+      "stratum_counts": {
+        "incident_only_keyword": 10,
+        "product_keyword_other_type": 2,
+        "product_keyword_telephone_type": 26,
+        "telephone_type_without_keyword": 22
+      },
+      "js_divergence_bits": 0.055167,
+      "status": "DESCRIPTIVE_ONLY"
+    },
+    {
+      "year": 2026,
+      "screened_records": 126,
+      "stratum_counts": {
+        "incident_only_keyword": 20,
+        "product_keyword_other_type": 10,
+        "product_keyword_telephone_type": 71,
+        "telephone_type_without_keyword": 25
+      },
+      "js_divergence_bits": 0.020755,
+      "status": "DESCRIPTIVE_ONLY"
+    }
+  ],
+  "interpretation": "Jensen-Shannon divergence describes broad candidate-stratum mix only. It does not establish smartphone prevalence, concept drift, accuracy loss, or alarm quality.",
+  "candidate_index_sha256": "39fd48f5f140361008d2d43c894f0e9de577884829ea5dbcc1a858f50214b47b"
+}

@@ -1,0 +1,41 @@
+{
+  "status": "FROZEN_SELECTED_MODEL_DESCRIPTIVE_MEASUREMENT",
+  "selected_model": "tfidf_centroid",
+  "policy": "Abstain only when both cosine scores are zero; no threshold tuning",
+  "runtime": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "partitions": {
+    "validation": {
+      "n": 19,
+      "abstained": 0,
+      "coverage": 1.0,
+      "accuracy_on_covered": 0.631578947368421,
+      "macro_f1_with_abstentions_as_errors": 0.5907692307692308,
+      "single_record_warm_ms": {
+        "median": 0.11804932728409767,
+        "p95": 0.25330018252134323,
+        "n_measurements": 570
+      }
+    },
+    "test": {
+      "n": 35,
+      "abstained": 0,
+      "coverage": 1.0,
+      "accuracy_on_covered": 0.8,
+      "macro_f1_with_abstentions_as_errors": 0.7939444911690496,
+      "single_record_warm_ms": {
+        "median": 0.1406497322022915,
+        "p95": 0.39289984852075577,
+        "n_measurements": 1050
+      }
+    }
+  },
+  "provenance": {
+    "split_sha256": "864e1845f7b5fe2628a9542bcd376ba90343f25ecda8bafebb3f2c213b2fa42f",
+    "policy_sha256": "137f9b87efde8e4b0493949fdad859ca8c5eb8fec11a903307358b469f6b387c",
+    "source_zip_sha256": "fa6efdea86eb037b13cdcbd2f266f6d261819ad82782c9ac0f408bc32a088812"
+  },
+  "limitation": "Local warm-process timing on a small selected challenge set; not a service-level latency guarantee."
+}

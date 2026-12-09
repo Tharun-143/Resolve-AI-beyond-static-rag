@@ -1,0 +1,23 @@
+{
+  "status": "FROZEN_BEFORE_HUMAN_REVIEW",
+  "frozen_at_utc": "2026-11-11T16:01:47.173383+00:00",
+  "source_sha256": "0b569841cc3c30f4744dc5afd01fde1fdb71788db8862f57eef7b18a2f665164",
+  "queue_sha256": "a9fe1e6d94d58f89e7fb8dafb6d3d69065073b76262821d7ba6f3a87f02ec275",
+  "code_sha256": {
+    "resolve_ai/retrieval.py": "0c808cd0e7fc8562b878ba40220f884e9d8acffa60c9b06cabb0f524cbe883b9",
+    "resolve_ai/grounding.py": "04a85f3d26eb405564cac9b3549c3bfe1eed4cf53f319ceaa5dd77dd2a7fbd4e",
+    "resolve_ai/rag.py": "5770c9431593fd6eacf837ea615286f46d7762eee607eea4003fe87d16d14deb",
+    "resolve_ai/rag_evaluation.py": "a56c619f6e49b949c74aeee2b52dd46b01f6c2558d4da8cce94af87114b70b24"
+  },
+  "metrics": [
+    "mean_recall_at_3",
+    "mean_reciprocal_rank",
+    "mean_precision_at_returned_on_answerable",
+    "unanswerable_abstention_rate",
+    "false_citation_count",
+    "exact_field_claim_support_rate",
+    "citation_identity_rate"
+  ],
+  "comparison": "No retrieval always abstains; lexical retrieval uses the frozen local code",
+  "limitation": "Two related Galaxy Note7 notices; one reviewer; selected query challenge set. No population or broad RAG claim."
+}

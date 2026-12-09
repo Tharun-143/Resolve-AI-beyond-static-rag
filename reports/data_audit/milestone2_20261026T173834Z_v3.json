@@ -1,0 +1,265 @@
+{
+  "status": "EXECUTED",
+  "cpsc_snapshot_sha256": "fa6efdea86eb037b13cdcbd2f266f6d261819ad82782c9ac0f408bc32a088812",
+  "fcc_schema_sha256": "879210094241f44af7437df4fe8d3f1cd94cd8c2887cfe88b75133afc57d9676",
+  "fcc_sample_sha256": "a75f50ddb53256556ce0d27640a9ffa21b129f0408f206bc0dddcc5020a59885",
+  "cpsc": {
+    "source": "CPSC SaferProducts public database export",
+    "incident_rows": 70000,
+    "incident_columns": [
+      "Report No.",
+      "Report Date",
+      "Sent to Manufacturer / Importer / Private Labeler",
+      "Publication Date",
+      "Category of Submitter",
+      "Product Description",
+      "Product Category",
+      "Product Sub Category",
+      "Product Type",
+      "Product Code",
+      "Manufacturer / Importer / Private Labeler Name",
+      "Brand",
+      "Model Name or Number",
+      "Serial Number",
+      "UPC",
+      "Date Manufactured",
+      "Manufacturer Date Code",
+      "Retailer",
+      "Retailer State",
+      "Purchase Date",
+      "Purchase Date Is Estimate",
+      "Incident Description",
+      "City",
+      "State",
+      "ZIP",
+      "Location",
+      "(Primary) Victim Severity",
+      "(Primary) Victim's Sex",
+      "My Relation To The (Primary) Victim",
+      "(Primary) Victim's Age (years)",
+      "Submitter Has Product",
+      "Product Was Damaged Before Incident",
+      "Damage Description",
+      "Damage Repaired",
+      "Product Was Modified Before Incident",
+      "Have You Contacted The Manufacturer",
+      "If Not Do You Plan To",
+      "Answer Explanation",
+      "Company Comments",
+      "Associated Report Numbers"
+    ],
+    "bad_width_rows": 0,
+    "distinct_nonempty_report_ids": 70000,
+    "duplicate_report_ids": 0,
+    "critical_missing_counts": {
+      "Report No.": 0,
+      "Report Date": 0,
+      "Publication Date": 0,
+      "Product Description": 0,
+      "Product Category": 0,
+      "Product Sub Category": 0,
+      "Product Type": 2,
+      "Brand": 2005,
+      "Model Name or Number": 10529,
+      "Incident Description": 1,
+      "(Primary) Victim Severity": 0
+    },
+    "source_severity_values": [
+      [
+        "Incident, No Injury",
+        41556
+      ],
+      [
+        "Injury, No First Aid or Medical Attention Received",
+        6680
+      ],
+      [
+        "Injury, First Aid Received by Non-Medical Professional",
+        6504
+      ],
+      [
+        "No Incident, No Injury",
+        4068
+      ],
+      [
+        "Injury, Seen by Medical Professional",
+        3658
+      ],
+      [
+        "Injury, Emergency Department Treatment Received",
+        2662
+      ],
+      [
+        "Injury, Level of care not known",
+        1766
+      ],
+      [
+        "Unspecified",
+        1720
+      ],
+      [
+        "Injury, Hospital Admission",
+        1030
+      ],
+      [
+        "Death",
+        356
+      ]
+    ],
+    "top_product_types": [
+      [
+        "Electric Ranges or Ovens (Excl Counter-top Ovens) (278)",
+        5612
+      ],
+      [
+        "Refrigerators (276)",
+        3479
+      ],
+      [
+        "Gas Ranges or Ovens (279)",
+        2560
+      ],
+      [
+        "Dishwashers (214)",
+        2503
+      ],
+      [
+        "Microwave Ovens (264)",
+        1861
+      ],
+      [
+        "Computers (Equipment and Electronic Games) (557)",
+        1682
+      ],
+      [
+        "Washing Machines, Other or Not Specified (140)",
+        1465
+      ],
+      [
+        "Ranges or Ovens, Not Specified (281)",
+        1331
+      ],
+      [
+        "Electric Coffee Makers or Teapots (217)",
+        1187
+      ],
+      [
+        "Footwear (1615)",
+        1127
+      ],
+      [
+        "Diapers (1512)",
+        1090
+      ],
+      [
+        "Light Bulbs (627)",
+        840
+      ],
+      [
+        "Nonmetal Cookware (Nonelectric) (461)",
+        837
+      ],
+      [
+        "Telephones or Telephone Accessories (550)",
+        764
+      ],
+      [
+        "Batteries (884)",
+        710
+      ],
+      [
+        "Battery Chargers/Adapters (883)",
+        679
+      ],
+      [
+        "Portable Electric Heaters (348)",
+        664
+      ],
+      [
+        "Electric Counter-top Ovens, Broilers or Toaster Ovens (216)",
+        663
+      ],
+      [
+        "Gas or Lp Grills or Stoves (For Outdoor Use) (3248)",
+        600
+      ],
+      [
+        "Bassinets or Cradles (1537)",
+        598
+      ]
+    ],
+    "publication_date_min": "2011-05-13",
+    "publication_date_max": "2026-10-23",
+    "parsed_publication_dates": 70000,
+    "report_date_min": "2011-03-11",
+    "report_date_max": "2026-10-05",
+    "parsed_report_dates": 70000,
+    "recall_rows": 10058,
+    "recall_columns": [
+      "Title",
+      "Date",
+      "Summary",
+      "Recall Number",
+      "Recall URL"
+    ],
+    "recall_missing_counts": {
+      "Summary": 2
+    },
+    "repair_rows": 1,
+    "repair_columns": [
+      "Title",
+      "Date",
+      "Summary",
+      "Repair Number"
+    ],
+    "repair_missing_counts": {},
+    "recall_file_bad_width_rows": 0,
+    "interpretation": "Source severity is a reported outcome field, not an expert hazard or resolution label. Counts are reports, not population incidence rates."
+  },
+  "fcc": {
+    "source": "FCC CGB Consumer Complaints Data 3xyp-aqkj",
+    "schema_fields": [
+      "id",
+      "ticket_created",
+      "date_created",
+      "issue_date",
+      "issue_time",
+      "issue_type",
+      "method",
+      "issue",
+      "caller_id_number",
+      "type_of_call_or_messge",
+      "advertiser_business_phone_number",
+      "city",
+      "state",
+      "zip",
+      "location_1",
+      "location_1_address",
+      "location_1_city",
+      "type_of_property_goods_or_services",
+      "location_1_state",
+      "location_1_zip"
+    ],
+    "sample_size": 100,
+    "sample_missing_counts": {
+      "id": 0,
+      "ticket_created": 0,
+      "issue_type": 0,
+      "method": 5,
+      "issue": 0
+    },
+    "sample_distinct_counts": {
+      "id": 100,
+      "ticket_created": 100,
+      "issue_type": 4,
+      "method": 10,
+      "issue": 11
+    },
+    "sample_issue_length": {
+      "min": 5,
+      "max": 64
+    },
+    "sampling_limit": "Latest 100 IDs selected; not a random or representative FCC sample.",
+    "narrative_availability": "NO_PUBLIC_NARRATIVE_FIELD_IN_PUBLISHED_SCHEMA"
+  }
+}

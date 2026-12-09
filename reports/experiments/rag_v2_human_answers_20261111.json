@@ -1,0 +1,21 @@
+{
+  "status": "USER_REVIEWED",
+  "reviewer": "Tharun A",
+  "reviewed_at_date": "2026-11-11",
+  "queue_sha256": "7cf6907dabd80e5e91cb722a857d563f5c40f4aa3b2bd53ec5cdb0568f9c927b",
+  "review_note": "User supplied all 12 labels in chat. The optional YouTube link for M04 was not used as evidence; the frozen set uses the official Apple page. C01 may have overlapping coverage because the later notice says all Note7 devices; preserve the user's label and disclose ambiguity.",
+  "answers": {
+    "C01": "16266",
+    "C02": "17011",
+    "C03": "BOTH",
+    "C04": "NONE",
+    "C05": "NONE",
+    "M01": "pixel_7a",
+    "M02": "pixel_6a",
+    "M03": "pixel_4a",
+    "M04": "iphone_14_plus",
+    "M05": "NONE",
+    "M06": "NONE",
+    "M07": "NONE"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "status": "CONTROLLED_RECOVERY_POLICY_COMPARISON",
+  "fault": "Primary retrieval unavailable; fallback intact or altered in memory",
+  "restoration_criterion": "Verified official snapshot, full recall on reviewed positives, and no false citations on reviewed negatives",
+  "source_sha256": "0b569841cc3c30f4744dc5afd01fde1fdb71788db8862f57eef7b18a2f665164",
+  "runs": [
+    {
+      "snapshot_variant": "intact_snapshot",
+      "policy": "no_recovery",
+      "snapshot_integrity_valid": true,
+      "fallback_used": false,
+      "provenance_valid_if_used": null,
+      "final_state": "degraded",
+      "quality": {
+        "answerable_cases": 3,
+        "unanswerable_cases": 2,
+        "mean_recall_at_3": 0.0,
+        "unanswerable_abstention_rate": 1.0,
+        "false_citation_count": 0
+      },
+      "restoration_criterion_met": false,
+      "elapsed_ms_local": 0.053,
+      "events": [
+        {
+          "action": "abstain_after_primary_outage"
+        }
+      ]
+    },
+    {
+      "snapshot_variant": "intact_snapshot",
+      "policy": "fixed_fallback",
+      "snapshot_integrity_valid": true,
+      "fallback_used": true,
+      "provenance_valid_if_used": true,
+      "final_state": "monitoring",
+      "quality": {
+        "answerable_cases": 3,
+        "unanswerable_cases": 2,
+        "mean_recall_at_3": 1.0,
+        "unanswerable_abstention_rate": 1.0,
+        "false_citation_count": 0
+      },
+      "restoration_criterion_met": true,
+      "elapsed_ms_local": 12.155,
+      "events": [
+        {
+          "action": "fallback_activated_without_integrity_check"
+        }
+      ]
+    },
+    {
+      "snapshot_variant": "intact_snapshot",
+      "policy": "hash_gated_fallback",
+      "snapshot_integrity_valid": true,
+      "fallback_used": true,
+      "provenance_valid_if_used": true,
+      "final_state": "monitoring",
+      "quality": {
+        "answerable_cases": 3,
+        "unanswerable_cases": 2,
+        "mean_recall_at_3": 1.0,
+        "unanswerable_abstention_rate": 1.0,
+        "false_citation_count": 0
+      },
+      "restoration_criterion_met": true,
+      "elapsed_ms_local": 5.318,
+      "events": [
+        {
+          "action": "warn",
+          "state": "warning"
+        },
+        {
+          "action": "degrade",
+          "state": "degraded"
+        },
+        {
+          "action": "validate_fallback",
+          "state": "candidate_validation"
+        },
+        {
+          "action": "fallback_activated",
+          "state": "monitoring"
+        }
+      ]
+    },
+    {
+      "snapshot_variant": "altered_snapshot",
+      "policy": "no_recovery",
+      "snapshot_integrity_valid": false,
+      "fallback_used": false,
+      "provenance_valid_if_used": null,
+      "final_state": "degraded",
+      "quality": {
+        "answerable_cases": 3,
+        "unanswerable_cases": 2,
+        "mean_recall_at_3": 0.0,
+        "unanswerable_abstention_rate": 1.0,
+        "false_citation_count": 0
+      },
+      "restoration_criterion_met": false,
+      "elapsed_ms_local": 0.179,
+      "events": [
+        {
+          "action": "abstain_after_primary_outage"
+        }
+      ]
+    },
+    {
+      "snapshot_variant": "altered_snapshot",
+      "policy": "fixed_fallback",
+      "snapshot_integrity_valid": false,
+      "fallback_used": true,
+      "provenance_valid_if_used": false,
+      "final_state": "monitoring",
+      "quality": {
+        "answerable_cases": 3,
+        "unanswerable_cases": 2,
+        "mean_recall_at_3": 1.0,
+        "unanswerable_abstention_rate": 1.0,
+        "false_citation_count": 0
+      },
+      "restoration_criterion_met": false,
+      "elapsed_ms_local": 4.634,
+      "events": [
+        {
+          "action": "fallback_activated_without_integrity_check"
+        }
+      ]
+    },
+    {
+      "snapshot_variant": "altered_snapshot",
+      "policy": "hash_gated_fallback",
+      "snapshot_integrity_valid": false,
+      "fallback_used": false,
+      "provenance_valid_if_used": null,
+      "final_state": "needs_human_review",
+      "quality": {
+        "answerable_cases": 3,
+        "unanswerable_cases": 2,
+        "mean_recall_at_3": 0.0,
+        "unanswerable_abstention_rate": 1.0,
+        "false_citation_count": 0
+      },
+      "restoration_criterion_met": false,
+      "elapsed_ms_local": 0.267,
+      "events": [
+        {
+          "action": "warn",
+          "state": "warning"
+        },
+        {
+          "action": "degrade",
+          "state": "degraded"
+        },
+        {
+          "action": "validate_fallback",
+          "state": "candidate_validation"
+        },
+        {
+          "action": "fallback_rejected",
+          "state": "needs_human_review"
+        }
+      ]
+    }
+  ],
+  "limitation": "Logical local fault injection on five previously reviewed queries. Not production availability or independent recovery-quality evidence.",
+  "provenance": {
+    "queue_sha256": "7cf6907dabd80e5e91cb722a857d563f5c40f4aa3b2bd53ec5cdb0568f9c927b",
+    "answers_sha256": "fc59010968962a09c1b5dd90a00b928dbc7ebaea67c166067937c9361d88b059",
+    "recovery_code_sha256": "42cd654bb3cd09513a434ec92340fc4da2be6ccff9c4bf1d4004d3f9ff7f4fb4",
+    "reviewer": "Tharun A"
+  }
+}

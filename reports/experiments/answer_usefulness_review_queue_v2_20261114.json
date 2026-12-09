@@ -1,0 +1,35 @@
+{
+  "status": "AWAITING_BLIND_TO_SYSTEM_NAME_HUMAN_USEFULNESS_REVIEW",
+  "instruction": "For each question, choose A, B, TIE, or UNSURE for the more useful answer that stays supported by the linked source. A safe abstention can be best for an unsupported issue. System names are hidden, but citation presence is visible.",
+  "cases": [
+    {
+      "id": "U01",
+      "question": "Does CPSC have a fire-hazard notice for the Samsung Galaxy Note7?",
+      "A": "I found 2 official smartphone recall notice candidate(s) in this saved snapshot. Review the cited notices and the exact model, sale period, and serial details before deciding applicability.\nRecall 17011: The lithium-ion battery in the Galaxy Note7 smartphones can overheat and catch fire, posing serious fire and burn hazard to consumers. Source: https://www.cpsc.gov/Recalls/2017/Samsung-Expands-Recall-of-Galaxy-Note7-Smartphones-Based-on-Additional-Incidents-with-Replacement-Phones\nRecall 16266: The lithium-ion battery in the Galaxy Note7 smartphones can overheat and catch fire, posing a serious burn hazard to consumers. Source: https://www.cpsc.gov/Recalls/2016/Samsung-Recalls-Galaxy-Note7-Smartphones\nNotice fields are quoted from the saved official records. Product applicability remains unverified.",
+      "B": "I cannot check a saved official notice or manufacturer page for this question. Please check the official source before deciding whether a program applies."
+    },
+    {
+      "id": "U02",
+      "question": "Which notice covers a Galaxy Note7 received as a replacement after the earlier recall?",
+      "A": "I found 1 official notice candidate(s) with the stated detail in a saved source field. Confirm exact product applicability in the notices.\nRecall 17011: This recall involves all Galaxy Note7 devices received as replacements as part of the previous Galaxy Note7 recall on September 15, 2016 and any Galaxy Note 7 with a green battery icon, regardless of date purchased or IMEI. Source: https://www.cpsc.gov/Recalls/2017/Samsung-Expands-Recall-of-Galaxy-Note7-Smartphones-Based-on-Additional-Incidents-with-Replacement-Phones\nNotice fields are quoted from the saved official records. Product applicability remains unverified.",
+      "B": "I cannot check a saved official notice or manufacturer page for this question. Please check the official source before deciding whether a program applies."
+    },
+    {
+      "id": "U03",
+      "question": "Is there a Google repair program for unexpected Pixel 7a battery swelling?",
+      "A": "I cannot check a saved official notice or manufacturer page for this question. Please check the official source before deciding whether a program applies.",
+      "B": "I found an official manufacturer service-program page with matching source text. Check the linked page for current terms and device-specific eligibility.\nGoogle page: Google has determined that certain Pixel 7a phones may experience unexpected battery swelling. Source: https://support.google.com/pixelphone/answer/16043453?hl=en\nGoogle page: If your device is working normally and does not show symptoms of battery swelling, you do not need to stop using it. Source: https://support.google.com/pixelphone/answer/16043453?hl=en\nManufacturer service program, not a CPSC recall; device eligibility is unverified."
+    },
+    {
+      "id": "U04",
+      "question": "Does the Pixel 7a battery page offer a rear camera repair program?",
+      "A": "This saved manufacturer page does not directly support that issue for the exact model. This does not prove that no other program exists. Device eligibility is unverified.",
+      "B": "I cannot check a saved official notice or manufacturer page for this question. Please check the official source before deciding whether a program applies."
+    }
+  ],
+  "source_sha256": {
+    "recalls": "0b569841cc3c30f4744dc5afd01fde1fdb71788db8862f57eef7b18a2f665164",
+    "programs": "04c4b0effe241bb4bd1b21bdecf32c3fa7214f2d19f5aa8ac214a0e52a25bf26"
+  },
+  "limitation": "Four selected questions, one reviewer, prior familiarity with these questions; this is a small usefulness check, not a general blind trial."
+}

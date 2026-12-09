@@ -1,0 +1,23 @@
+{
+  "status": "AWAITING_INDEPENDENT_HUMAN_RELEVANCE_REVIEW",
+  "source_snapshot_sha256": "0b569841cc3c30f4744dc5afd01fde1fdb71788db8862f57eef7b18a2f665164",
+  "candidate_notices": {
+    "16266": "https://www.cpsc.gov/Recalls/2016/Samsung-Recalls-Galaxy-Note7-Smartphones",
+    "17011": "https://www.cpsc.gov/Recalls/2017/Samsung-Expands-Recall-of-Galaxy-Note7-Smartphones-Based-on-Additional-Incidents-with-Replacement-Phones"
+  },
+  "instruction": "For each question, mark which notice directly supports an answer: 16266, 17011, BOTH, NONE, or UNSURE. A general mention of phones or accessories does not count as an exact smartphone recall match.",
+  "cases": [
+    {"id": "R01", "query": "My Galaxy Note7 gets very hot during charging. Is there an official recall notice?", "model": "Galaxy Note7", "human_relevance": null},
+    {"id": "R02", "query": "Does CPSC have a fire-hazard notice for the Samsung Galaxy Note7?", "model": "Galaxy Note7", "human_relevance": null},
+    {"id": "R03", "query": "I received a replacement Galaxy Note7. Is there a recall notice for replacement devices?", "model": "Galaxy Note7", "human_relevance": null},
+    {"id": "R04", "query": "My Galaxy Note7 shows a green battery icon. Does an official notice mention that?", "model": "Galaxy Note7", "human_relevance": null},
+    {"id": "R05", "query": "Is there a recall for a hot Pixel 7 Pro?", "model": "Pixel 7 Pro", "human_relevance": null},
+    {"id": "R06", "query": "Does a Galaxy S7 Edge fire report match these notices?", "model": "Galaxy S7 Edge", "human_relevance": null},
+    {"id": "R07", "query": "My iPhone 15 Pro Max battery swelled. Is a recall notice in this saved set?", "model": "iPhone 15 Pro Max", "human_relevance": null},
+    {"id": "R08", "query": "Is a Google Pixel 7a included in these recall notices?", "model": "Google Pixel 7a", "human_relevance": null},
+    {"id": "R09", "query": "A camera grip for an iPhone is overheating. Is this a smartphone handset recall?", "model": "iPhone", "human_relevance": null},
+    {"id": "R10", "query": "A phone charger sparks. Which smartphone handset recall applies?", "model": null, "human_relevance": null},
+    {"id": "R11", "query": "A Samsung phone caught fire. Which exact smartphone model is recalled?", "model": null, "human_relevance": null},
+    {"id": "R12", "query": "Does a Galaxy Note70 have a recall notice in this set?", "model": "Galaxy Note70", "human_relevance": null}
+  ]
+}

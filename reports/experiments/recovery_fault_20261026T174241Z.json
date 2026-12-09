@@ -1,0 +1,88 @@
+{
+  "status": "CONTROLLED_FAULT_RUN",
+  "snapshot_sha256": "0b569841cc3c30f4744dc5afd01fde1fdb71788db8862f57eef7b18a2f665164",
+  "valid_fallback": {
+    "status": "SAFE_FALLBACK_RESPONSE",
+    "fault": "CONTROLLED_RETRIEVAL_INDEX_UNAVAILABLE",
+    "restoration_criterion": "Local fallback returns official cited candidates or an explicit abstention",
+    "criterion_met": true,
+    "final_state": "monitoring",
+    "active_version": "official-lexical-snapshot",
+    "retrieval_status": "CANDIDATES_REQUIRE_PRODUCT_MATCH_REVIEW",
+    "candidate_count": 2,
+    "elapsed_ms_local": 0.733,
+    "events": [
+      {
+        "at_utc": "2026-11-06T08:15:26.746396+00:00",
+        "state": "warning",
+        "action": "warn",
+        "active_version": "primary-index-unavailable",
+        "reason": "CONTROLLED_RETRIEVAL_INDEX_UNAVAILABLE"
+      },
+      {
+        "at_utc": "2026-11-06T08:15:26.746396+00:00",
+        "state": "degraded",
+        "action": "degrade",
+        "active_version": "primary-index-unavailable",
+        "reason": "PRIMARY_INDEX_QUERY_BLOCKED"
+      },
+      {
+        "at_utc": "2026-11-06T08:15:26.746396+00:00",
+        "state": "candidate_validation",
+        "action": "validate_fallback",
+        "active_version": "primary-index-unavailable",
+        "candidate": "official-lexical-snapshot"
+      },
+      {
+        "at_utc": "2026-11-06T08:15:26.746396+00:00",
+        "state": "monitoring",
+        "action": "fallback_activated",
+        "active_version": "official-lexical-snapshot",
+        "previous_version": "primary-index-unavailable"
+      }
+    ],
+    "interpretation": "Controlled local component test, not production availability or retrieval-quality evidence."
+  },
+  "rejected_fallback": {
+    "status": "NEEDS_HUMAN_REVIEW",
+    "fault": "CONTROLLED_RETRIEVAL_INDEX_UNAVAILABLE",
+    "restoration_criterion": "Local fallback returns official cited candidates or an explicit abstention",
+    "criterion_met": false,
+    "final_state": "needs_human_review",
+    "active_version": "primary-index-unavailable",
+    "retrieval_status": null,
+    "candidate_count": 0,
+    "elapsed_ms_local": 0.031,
+    "events": [
+      {
+        "at_utc": "2026-11-06T08:15:26.747858+00:00",
+        "state": "warning",
+        "action": "warn",
+        "active_version": "primary-index-unavailable",
+        "reason": "CONTROLLED_RETRIEVAL_INDEX_UNAVAILABLE"
+      },
+      {
+        "at_utc": "2026-11-06T08:15:26.747858+00:00",
+        "state": "degraded",
+        "action": "degrade",
+        "active_version": "primary-index-unavailable",
+        "reason": "PRIMARY_INDEX_QUERY_BLOCKED"
+      },
+      {
+        "at_utc": "2026-11-06T08:15:26.747858+00:00",
+        "state": "candidate_validation",
+        "action": "validate_fallback",
+        "active_version": "primary-index-unavailable",
+        "candidate": "official-lexical-snapshot"
+      },
+      {
+        "at_utc": "2026-11-06T08:15:26.747858+00:00",
+        "state": "needs_human_review",
+        "action": "fallback_rejected",
+        "active_version": "primary-index-unavailable",
+        "candidate": "official-lexical-snapshot"
+      }
+    ],
+    "interpretation": "Controlled local component test, not production availability or retrieval-quality evidence."
+  }
+}

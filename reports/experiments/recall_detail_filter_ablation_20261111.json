@@ -1,0 +1,32 @@
+{
+  "status": "RECALL_DETAIL_FILTER_ABLATION",
+  "v1_without_detail_filter": {
+    "n_scored": 5,
+    "n_answerable": 3,
+    "n_unanswerable": 2,
+    "mean_recall_at_3": 1.0,
+    "mean_precision_at_returned_on_answerable": 0.6666666666666666,
+    "unanswerable_abstention_rate": 1.0,
+    "false_citation_count": 0,
+    "exact_field_claim_support_rate": 1.0,
+    "citation_identity_rate": 1.0
+  },
+  "v2_with_detail_filter": {
+    "n_scored": 5,
+    "n_answerable": 3,
+    "n_unanswerable": 2,
+    "mean_recall_at_3": 1.0,
+    "mean_precision_at_returned_on_answerable": 0.8333333333333334,
+    "unanswerable_abstention_rate": 1.0,
+    "false_citation_count": 0,
+    "exact_field_claim_support_rate": 1.0,
+    "citation_identity_rate": 1.0
+  },
+  "provenance": {
+    "source_sha256": "0b569841cc3c30f4744dc5afd01fde1fdb71788db8862f57eef7b18a2f665164",
+    "queue_sha256": "7cf6907dabd80e5e91cb722a857d563f5c40f4aa3b2bd53ec5cdb0568f9c927b",
+    "answers_sha256": "fc59010968962a09c1b5dd90a00b928dbc7ebaea67c166067937c9361d88b059",
+    "v2_report_sha256": "3d4b487be78fa93cf0cfb1767c5f9453469ab34ef07510307612c7ef5896c9a1"
+  },
+  "limitation": "Five selected single-reviewer questions. C01 has overlapping notice coverage; not a population effect estimate."
+}

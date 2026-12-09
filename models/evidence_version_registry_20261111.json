@@ -1,0 +1,17 @@
+{
+  "status": "LOCAL_EVIDENCE_VERSION_REGISTRY",
+  "active_version": "manufacturer_v2",
+  "versions": {
+    "manufacturer_v1": {
+      "code_path": "resolve_ai/manufacturer_evidence.py",
+      "code_sha256": "257d0476b41fbf6aea5e343fd54f269229a59d343989a082034850f30de17cd5"
+    },
+    "manufacturer_v2": {
+      "code_path": "resolve_ai/manufacturer_evidence_v2.py",
+      "code_sha256": "e06f978c78f76882b0d43b64cb46e38fb2d3ce5108e74b2c26f62acbfe50f6eb"
+    }
+  },
+  "source_index_sha256": "04c4b0effe241bb4bd1b21bdecf32c3fa7214f2d19f5aa8ac214a0e52a25bf26",
+  "gate_report_sha256": "95be1faf2458d959e4f1744157dcf00f1a8f80e578c5551606d921a2b3f88a05",
+  "note": "Exploratory local registry. Human-reviewed small set; no automatic deployment or production claim."
+}

@@ -1,0 +1,23 @@
+{
+  "status": "FROZEN_BEFORE_REVIEW",
+  "seed": 20261114,
+  "mapping": {
+    "U01": {
+      "A": "source_bound",
+      "B": "no_retrieval"
+    },
+    "U02": {
+      "A": "source_bound",
+      "B": "no_retrieval"
+    },
+    "U03": {
+      "A": "no_retrieval",
+      "B": "source_bound"
+    },
+    "U04": {
+      "A": "source_bound",
+      "B": "no_retrieval"
+    }
+  },
+  "queue_sha256": "30db0c4f8d4e646d9a21dcdc523d5afa4a9bfa1345cc7c810189a2f795a4edd6"
+}

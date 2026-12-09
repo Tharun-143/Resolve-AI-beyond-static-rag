@@ -1,0 +1,5 @@
+source_id,title,publisher,url,access_date,status,supported_claim
+S1,CPSC Data,U.S. Consumer Product Safety Commission,https://www.cpsc.gov/Data,2026-10-26,VERIFIED,Official data discovery page
+S2,SaferProducts Public Search,U.S. Consumer Product Safety Commission,https://www.saferproducts.gov/PublicSearch,2026-10-26,VERIFIED,Links public database export
+S3,CGB Consumer Complaints Data,Federal Communications Commission,https://opendata.fcc.gov/Consumer/CGB-Consumer-Complaints-Data/3xyp-aqkj,2026-10-26,VERIFIED,Official FCC public dataset page
+S4,CPSC Recalls API Information,U.S. Consumer Product Safety Commission,https://www.cpsc.gov/Recalls/CPSC-Recalls-Application-Program-Interface-API-Information,2026-10-26,VERIFIED,Documents official recall API and JSON access

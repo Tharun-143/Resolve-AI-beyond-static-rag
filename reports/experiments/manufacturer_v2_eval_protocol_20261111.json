@@ -1,0 +1,23 @@
+{
+  "status": "FROZEN_BEFORE_HUMAN_REVIEW",
+  "frozen_at_utc": "2026-11-11T16:24:41.4183468Z",
+  "input_sha256": {
+    "reports/experiments/manufacturer_v2_review_queue_20261111.json": "02a5b0f758ab4d2aa471dbbe0b4cc9dc3ba22cdbda15c4d37e5be9a42ec91d12",
+    "data/curated/manufacturer_programs_v3_20261111.json": "04c4b0effe241bb4bd1b21bdecf32c3fa7214f2d19f5aa8ac214a0e52a25bf26",
+    "data/curated/manufacturer_programs_v3_20261111_manifest.json": "ff85ffdaec3bb454f6e3478079feb96c0f6cbcb3d9fe6c54a3f1e6e7ff3ce57f"
+  },
+  "code_sha256": {
+    "resolve_ai/manufacturer_evidence_v2.py": "e06f978c78f76882b0d43b64cb46e38fb2d3ce5108e74b2c26f62acbfe50f6eb",
+    "resolve_ai/manufacturer_evidence.py": "257d0476b41fbf6aea5e343fd54f269229a59d343989a082034850f30de17cd5",
+    "scripts/evaluate_manufacturer_v2_review.py": "5b87ce70289105ffa68a4c086deca7e8ab718d1b650511ca36059b1e66131f6b"
+  },
+  "metrics": [
+    "mean_recall_at_3",
+    "mean_precision_at_returned_on_answerable",
+    "unanswerable_abstention_rate",
+    "false_citation_count",
+    "exact_field_claim_support_rate",
+    "citation_identity_rate"
+  ],
+  "limitation": "Six selected questions, four official manufacturer pages, one reviewer; no broad quality claim"
+}

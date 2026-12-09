@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "artifact_sha256": "628a71c5751026b28a62c10f523186edf3e2fb6b40c6cc3f0d4befb2b35ceb3c",
+  "split_sha256": "864e1845f7b5fe2628a9542bcd376ba90343f25ecda8bafebb3f2c213b2fa42f",
+  "final_result_sha256": "a957b294e1535be97ddae55cf0743c833e3277697503f0e9e458de79c63ebe07",
+  "test_n": 35,
+  "accuracy": 0.8,
+  "macro_f1": 0.7939444911690496,
+  "coverage": 1.0,
+  "note": "Aggregate comparison only; no source narratives or row-level predictions saved."
+}

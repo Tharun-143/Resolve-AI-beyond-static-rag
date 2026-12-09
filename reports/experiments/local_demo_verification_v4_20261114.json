@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "checks": {
+    "reviewed_classifier_score_displayed": true,
+    "classifier_inference": true,
+    "classifier_explanation_terms": true,
+    "official_recall_cited": true,
+    "unsupported_recall_abstains": true,
+    "manufacturer_program_cited": true,
+    "unsupported_program_abstains": true,
+    "drift_monitor_loaded": true,
+    "monitor_playback_loaded": true,
+    "recovery_matrix_loaded": true,
+    "human_review_loaded": true,
+    "viva_page_loaded": true,
+    "viva_assets_loaded": true,
+    "source_linked_results_loaded": true
+  },
+  "provenance": {
+    "classifier_artifact_sha256": "628a71c5751026b28a62c10f523186edf3e2fb6b40c6cc3f0d4befb2b35ceb3c",
+    "recall_source_sha256": "0b569841cc3c30f4744dc5afd01fde1fdb71788db8862f57eef7b18a2f665164",
+    "manufacturer_index_sha256": "04c4b0effe241bb4bd1b21bdecf32c3fa7214f2d19f5aa8ac214a0e52a25bf26",
+    "drift_report_sha256": "6bd43a801d3b085b665538e26ce439c24ad8f5ed301596b8ebb38e5405c341ff",
+    "recovery_report_sha256": "361d39563f678be22e14e4a743b7297f9fede8a9618098ce57bd5c1db1bdfa80"
+  },
+  "limitation": "Local reproducibility demo only; selected reviewed data and cached sources. No live safety determination."
+}

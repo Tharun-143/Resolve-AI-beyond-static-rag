@@ -1,0 +1,18 @@
+{
+  "status": "AWAITING_INDEPENDENT_HUMAN_RELEVANCE_REVIEW",
+  "instruction": "For each question, mark the official manufacturer page that directly supports the exact model and issue, or NONE. A page merely mentioning the product or a caveat about unrelated damage does not count.",
+  "sources": {
+    "pixel_7a": "https://support.google.com/pixelphone/answer/16043453?hl=en",
+    "pixel_6a": "https://support.google.com/pixelphone/answer/16340779?hl=en",
+    "pixel_4a": "https://support.google.com/pixelphone/answer/15701861?hl=en",
+    "iphone_14_plus": "https://support.apple.com/en-us/iphone-14-plus-service-program-for-rear-camera-issue"
+  },
+  "cases": [
+    {"id": "N01", "lane": "manufacturer", "query": "My Pixel 7a back cover is bulging. Does a Google program address this issue?", "model": "Pixel 7a"},
+    {"id": "N02", "lane": "manufacturer", "query": "Does Google describe a potential overheating risk for certain Pixel 6a batteries?", "model": "Pixel 6a"},
+    {"id": "N03", "lane": "manufacturer", "query": "Does the Apple page cover an iPhone 14 Plus rear camera with no preview?", "model": "iPhone 14 Plus"},
+    {"id": "N04", "lane": "manufacturer", "query": "Does the Pixel 6a battery page offer a cracked display repair program?", "model": "Pixel 6a"},
+    {"id": "N05", "lane": "manufacturer", "query": "Does the Pixel 4a battery page cover a blurry camera?", "model": "Pixel 4a"},
+    {"id": "N06", "lane": "manufacturer", "query": "Does the Pixel 7a battery page cover a sparking charger cable?", "model": "Pixel 7a"}
+  ]
+}

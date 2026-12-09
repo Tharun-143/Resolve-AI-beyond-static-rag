@@ -1,0 +1,127 @@
+{
+  "status": "REVIEWED_MANUFACTURER_QUERY_EVALUATION_V2",
+  "n_scored": 6,
+  "n_unsure": 0,
+  "n_answerable": 3,
+  "n_unanswerable": 3,
+  "mean_recall_at_3": 1.0,
+  "mean_precision_at_returned_on_answerable": 1.0,
+  "unanswerable_abstention_rate": 1.0,
+  "false_citation_count": 0,
+  "exact_field_claim_support_rate": 1.0,
+  "citation_identity_rate": 1.0,
+  "no_retrieval_baseline": {
+    "mean_recall_at_3": 0,
+    "unanswerable_abstention_rate": 1
+  },
+  "rows": [
+    {
+      "id": "N01",
+      "status": "SCORED",
+      "expected_ids": [
+        "pixel_7a"
+      ],
+      "retrieved_ids": [
+        "pixel_7a"
+      ],
+      "answerable": true,
+      "recall_at_3": 1.0,
+      "precision_at_returned": 1.0,
+      "correct_abstention": false,
+      "false_citation": false,
+      "claim_count": 3,
+      "exact_claim_count": 3,
+      "citation_count": 3,
+      "valid_citation_count": 3
+    },
+    {
+      "id": "N02",
+      "status": "SCORED",
+      "expected_ids": [
+        "pixel_6a"
+      ],
+      "retrieved_ids": [
+        "pixel_6a"
+      ],
+      "answerable": true,
+      "recall_at_3": 1.0,
+      "precision_at_returned": 1.0,
+      "correct_abstention": false,
+      "false_citation": false,
+      "claim_count": 3,
+      "exact_claim_count": 3,
+      "citation_count": 3,
+      "valid_citation_count": 3
+    },
+    {
+      "id": "N03",
+      "status": "SCORED",
+      "expected_ids": [
+        "iphone_14_plus"
+      ],
+      "retrieved_ids": [
+        "iphone_14_plus"
+      ],
+      "answerable": true,
+      "recall_at_3": 1.0,
+      "precision_at_returned": 1.0,
+      "correct_abstention": false,
+      "false_citation": false,
+      "claim_count": 3,
+      "exact_claim_count": 3,
+      "citation_count": 3,
+      "valid_citation_count": 3
+    },
+    {
+      "id": "N04",
+      "status": "SCORED",
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "answerable": false,
+      "recall_at_3": null,
+      "precision_at_returned": null,
+      "correct_abstention": true,
+      "false_citation": false,
+      "claim_count": 0,
+      "exact_claim_count": 0,
+      "citation_count": 0,
+      "valid_citation_count": 0
+    },
+    {
+      "id": "N05",
+      "status": "SCORED",
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "answerable": false,
+      "recall_at_3": null,
+      "precision_at_returned": null,
+      "correct_abstention": true,
+      "false_citation": false,
+      "claim_count": 0,
+      "exact_claim_count": 0,
+      "citation_count": 0,
+      "valid_citation_count": 0
+    },
+    {
+      "id": "N06",
+      "status": "SCORED",
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "answerable": false,
+      "recall_at_3": null,
+      "precision_at_returned": null,
+      "correct_abstention": true,
+      "false_citation": false,
+      "claim_count": 0,
+      "exact_claim_count": 0,
+      "citation_count": 0,
+      "valid_citation_count": 0
+    }
+  ],
+  "provenance": {
+    "protocol_sha256": "4f357a7f58b1abd3c3e35039d70fe8852382608f4c82fbe21aacf5d27dae813c",
+    "answers_sha256": "b1b0036cdd54107adc1fc912b3244add72e1c19076e270118326eaf350dc7200",
+    "reviewer": "Tharun A"
+  },
+  "limitation": "Six selected questions over four pages; one reviewer; no broad quality estimate."
+}

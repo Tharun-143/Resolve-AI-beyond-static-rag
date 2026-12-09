@@ -1,0 +1,13 @@
+{
+  "status": "USER_REVIEWED",
+  "reviewer": "Tharun A",
+  "reviewed_at_date": "2026-11-14",
+  "queue_sha256": "5d00ab13f3ee632fbbe74f9b9975908bbf86a8011900d0f9dc96151c8623b2a8",
+  "review_note": "User selected preferences in chat after seeing concise paraphrases of the four frozen answer pairs, preserving A/B mapping and official links. This is a blind-to-system-name summary preference review, not a verbatim-output review.",
+  "answers": {
+    "U01": "A",
+    "U02": "A",
+    "U03": "B",
+    "U04": "A"
+  }
+}

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="RESOLVE AI: an interactive, source-grounded smartphone report investigation lab.">
+  <title>RESOLVE AI · Investigation Lab</title>
+  <link rel="stylesheet" href="/static/lab.css">
+  <script defer src="/static/lab.js"></script>
+</head>
+<body>
+  <a class="skip" href="#investigate">Skip to investigation</a>
+  <div class="app-shell">
+  <aside class="sidebar" id="sidebar" aria-label="Website navigation">
+    <a class="brand" href="#overview" aria-label="RESOLVE AI overview"><span class="brand-mark" aria-hidden="true">R<span>●</span></span><span>RESOLVE <b>AI</b><small>INVESTIGATION LAB</small></span></a>
+    <div class="sidebar-rule"></div>
+    <nav class="side-nav" aria-label="Main menu">
+      <p class="nav-group">WORKSPACE</p>
+      <a class="nav-link active" href="#overview" data-view-target="overview" aria-current="page"><span class="nav-icon" aria-hidden="true">◈</span><span>Overview</span><small>01</small></a>
+      <a class="nav-link" href="#investigate" data-view-target="investigate"><span class="nav-icon" aria-hidden="true">⌕</span><span>Investigate report</span><small>02</small></a>
+      <p class="nav-group">SYSTEM LABS</p>
+      <a class="nav-link" href="#drift-lab" data-view-target="drift-lab"><span class="nav-icon" aria-hidden="true">⌁</span><span>Drift monitor</span><small>03</small></a>
+      <a class="nav-link" href="#recovery-lab" data-view-target="recovery-lab"><span class="nav-icon" aria-hidden="true">⟲</span><span>Recovery lab</span><small>04</small></a>
+      <p class="nav-group">RESEARCH</p>
+      <a class="nav-link" href="#results" data-view-target="results"><span class="nav-icon" aria-hidden="true">▥</span><span>Measured results</span><small>05</small></a>
+    </nav>
+    <div class="sidebar-bottom"><span class="local-badge"><span class="live-dot"></span> LOCAL RESEARCH PROTOTYPE</span><p>Smartphone handsets only<br>Saved official sources</p></div>
+  </aside>
+  <button id="sidebar-backdrop" class="sidebar-backdrop" type="button" aria-label="Close navigation" hidden></button>
+  <div class="page-area">
+  <header class="page-topbar"><button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button><div><span>RESOLVE AI <span class="topbar-divider">/</span> <strong id="view-name">OVERVIEW</strong></span><small id="view-description">Explore the investigation lab</small></div><span class="topbar-right"></header>
+  <main id="main">
+    <section id="overview" class="hero wrap app-view" data-view="overview">
+      <div class="hero-copy"><p class="eyebrow"><span class="eyebrow-line"></span> <span class="eyebrow-index">/ 01—04</span></p>
+        <h1>Watch a report become a <em>sourced decision.</em></h1>
+        <p class="hero-lede">Enter a smartphone incident. Follow the model’s product-type decision, inspect the official evidence, then see how the system reacts to drift and retrieval failure.</p>
+        <a class="hero-cta" href="#investigate">Start investigation <span aria-hidden="true">↘</span></a>
+        <p class="scope-line">Smartphone handsets only <span>·</span> Saved official sources <span>·</span> No live safety determination</p>
+      </div>
+      <div class="hero-orbit" aria-hidden="true"><div class="orbit-ring orbit-outer"></div><div class="orbit-ring orbit-middle"></div><div class="orbit-core">R</div><span class="orbit-node node-a">ML</span><span class="orbit-node node-b">RAG</span><span class="orbit-node node-c">DRIFT</span><span class="orbit-node node-d">RECOVER</span><div class="hero-cross cross-a">+</div><div class="hero-cross cross-b">+</div></div>
+    </section>
+
+    <section id="investigate" class="lab-section wrap app-view" data-view="investigate" aria-labelledby="investigate-title" hidden>
+      <div class="section-heading"><div><p class="eyebrow">01 / LIVE INVESTIGATION</p><h2 id="investigate-title">Put a report under the lens.</h2><p>Use a prepared story for a reliable viva run, or enter your own report.</p></div><span class="section-count">01—02</span></div>
+      <div class="story-row" role="group" aria-label="Prepared demo stories">
+        <button class="story-card" type="button" data-story="note7"><span class="story-number">STORY 01</span><strong>Supported Note7</strong><span>Official fire-hazard notice</span><span class="story-arrow" aria-hidden="true">↗</span></button>
+        <button class="story-card" type="button" data-story="note8"><span class="story-number">STORY 02</span><strong>Unsupported issue</strong><span>Safe evidence abstention</span><span class="story-arrow" aria-hidden="true">↗</span></button>
+        <button class="story-card" type="button" data-story="pixel"><span class="story-number">STORY 03</span><strong>Pixel 7a program</strong><span>Manufacturer source, separate lane</span><span class="story-arrow" aria-hidden="true">↗</span></button>
+      </div>
+
+      <div class="workbench">
+        <div class="input-side">
+          <div class="panel-topline"><span class="panel-index">INPUT / REPORT</span><span class="panel-icon" aria-hidden="true">✳</span></div>
+          <form id="report-form" data-initial-query="__INITIAL_QUERY__">
+            <label for="description">What happened?</label>
+            <textarea id="description" maxlength="5000" required placeholder="Example: My Samsung Galaxy Note7 smartphone overheated and started smoking."></textarea>
+            <div class="form-row"><div><label for="model">Exact phone model</label><input id="model" maxlength="80" required placeholder="Galaxy Note7"></div><div><label for="question">Evidence question</label><input id="question" maxlength="120" required placeholder="Galaxy Note7 fire hazard"></div></div>
+            <button class="primary-btn" type="submit">Investigate report <span aria-hidden="true">↗</span></button>
+            <p class="field-note">Do not enter names, addresses, or contact details. Report text is processed locally for this request and is not saved by this page.</p>
+          </form>
+        </div>
+        <div class="decision-side" aria-live="polite">
+          <div class="panel-topline"><span class="panel-index">DECISION / TRACE</span><span class="trace-state" id="trace-state">AWAITING REPORT</span></div>
+          <div class="pipeline" aria-label="Investigation stages"><div class="stage" data-stage="1"><span>01</span> Detect</div><div class="stage" data-stage="2"><span>02</span> Search</div><div class="stage" data-stage="3"><span>03</span> Verify</div></div>
+          <div id="trace-progress" class="trace-progress" role="status" aria-live="polite" hidden><div class="trace-loader" aria-hidden="true"><div class="trace-spinner"></div><span id="trace-progress-number">01</span></div><div class="trace-progress-copy"><span class="result-kicker" id="trace-progress-kicker">DETECT / ML MODEL</span><h3 id="trace-progress-title">Reading the report</h3><p id="trace-progress-detail">The trained model is checking whether this report describes a smartphone handset.</p></div><div class="trace-progress-bar"><span id="trace-progress-fill"></span></div><ol class="trace-checklist"><li id="trace-detect">Detect product type</li><li id="trace-search">Search saved official sources</li><li id="trace-verify">Verify source support</li></ol></div>
+          <div id="investigation-output" class="investigation-output empty-state"><div class="empty-symbol" aria-hidden="true">⌁</div><h3>Your investigation starts here.</h3><p>The report’s product type, source matches, and supporting excerpts will appear in this space.</p></div>
+        </div>
+      </div>
+      <p class="under-note"><span class="info-dot">i</span> The model screens whether the report concerns a smartphone handset. It does not diagnose a hazard, confirm a recall, or verify device eligibility.</p>
+    </section>
+
+    <section id="drift-lab" class="lab-section alt-section app-view" data-view="drift-lab" aria-labelledby="drift-title" hidden><div class="wrap">
+      <div class="section-heading"><div><p class="eyebrow">02 / KNOWLEDGE DRIFT</p><h2 id="drift-title">What if the incoming reports change?</h2><p>The monitor compares the mix of screened reports against a historical reference.</p></div><span class="section-count">03</span></div>
+      <div class="simulation-grid"><div class="simulation-display"><div class="panel-topline"><span class="panel-index">INPUT-MIX MONITOR</span><span id="drift-badge" class="state-pill normal">NORMAL</span></div>
+        <div class="signal-head"><span>HISTORICAL THRESHOLD</span><strong id="drift-threshold">0.074828</strong><span>JS DIVERGENCE · BITS</span></div>
+        <div class="drift-track"><div class="drift-limit"></div><div class="drift-point" id="drift-point"></div></div>
+        <div class="drift-scale"><span>USUAL MIX</span><span>MORE DIFFERENT</span></div>
+        <div class="window-list" id="window-list"><div class="window-item selected"><span>2025</span><strong>0.055167</strong><small>NORMAL</small></div><div class="window-item"><span>2026</span><strong>0.020755</strong><small>NORMAL</small></div><div class="window-item muted-window"><span>SHIFT 1</span><strong>—</strong><small>SIMULATED</small></div><div class="window-item muted-window"><span>SHIFT 2</span><strong>—</strong><small>SIMULATED</small></div></div>
+      </div><div class="simulation-copy"><span class="side-kicker">CONTROLLED PLAYBACK</span><h3 id="drift-message">The observed later windows stayed within the calibrated limit.</h3><p id="drift-detail">Press the button to replay a deliberately changed report mix. The first artificial window raises a watch; the second raises an alarm.</p><button id="drift-button" class="secondary-btn" type="button">Inject simulated shift <span aria-hidden="true">↗</span></button><button id="drift-reset" class="text-btn" type="button" hidden>Reset drift playback</button><p class="small-limit">Injected-window marker positions are illustrative; the saved experiment records their statuses. This shows input-mix change, not real concept drift or measured accuracy loss.</p></div></div>
+    </div></section>
+
+    <section id="recovery-lab" class="lab-section wrap app-view" data-view="recovery-lab" aria-labelledby="recovery-title" hidden><div class="section-heading"><div><p class="eyebrow">03 / ADAPTIVE RECOVERY</p><h2 id="recovery-title">When retrieval fails, what happens next?</h2><p>Replay saved fault tests to see the fallback decision, source check, and outcome.</p></div><span class="section-count">04</span></div>
+      <div class="recovery-layout"><div class="recovery-control"><div class="panel-topline"><span class="panel-index">FAULT SIMULATOR</span><span class="panel-icon" aria-hidden="true">⌘</span></div><label for="fault-select">Choose a failure</label><select id="fault-select"><option value="primary_timeout">Primary retrieval timeout</option><option value="primary_missing_index">Primary index missing</option><option value="fallback_malformed_json">Fallback file damaged</option><option value="fallback_hash_mismatch">Fallback hash mismatch</option></select><label for="policy-select">Choose a response policy</label><select id="policy-select"><option value="hash_gated_fallback">Verified fallback</option><option value="fixed_fallback">Unverified fixed fallback</option><option value="no_recovery">No recovery</option></select><button id="recovery-button" type="button" class="primary-btn danger-btn">Run saved fault test <span aria-hidden="true">↗</span></button><p class="field-note">This replays a controlled local experiment. It does not shut down a live service or measure network wait time.</p></div>
+      <div class="recovery-stage"><div class="panel-topline"><span class="panel-index">RECOVERY / DECISION TRAIL</span><span id="recovery-badge" class="trace-state">READY</span></div><div class="recovery-flow"><div class="flow-node"><span>01</span><strong>PRIMARY</strong><small id="primary-state">Awaiting fault</small></div><div class="flow-link" aria-hidden="true">→</div><div class="flow-node"><span>02</span><strong>FALLBACK CHECK</strong><small id="fallback-state">Awaiting check</small></div><div class="flow-link" aria-hidden="true">→</div><div class="flow-node"><span>03</span><strong>OUTCOME</strong><small id="outcome-state">Awaiting result</small></div></div><div class="recovery-verdict" id="recovery-verdict"><div class="empty-symbol" aria-hidden="true">⌁</div><p>Choose a fault and run the saved test to see the decision trail.</p></div></div></div>
+    </section>
+
+    <section id="results" class="results-section app-view" data-view="results" aria-labelledby="results-title" hidden><div class="wrap"><div class="results-intro"><p class="eyebrow">04 / MEASURED RESULTS</p><h2 id="results-title">What we can actually claim.</h2><p>Every number below comes from the saved, selected research evaluations.</p></div><div class="result-cards"><article><span>PRODUCT-TYPE MODEL</span><strong>80%</strong><p>Accuracy on 35 held-back, reviewed cases</p></article><article><span>RECALL EVIDENCE</span><strong>5 / 5</strong><p>Reviewed questions handled with the expected support or abstention</p></article><article><span>MANUFACTURER EVIDENCE</span><strong>6 / 6</strong><p>Reviewed questions handled with the expected support or abstention</p></article><article><span>RECOVERY TESTS</span><strong>12</strong><p>Controlled local policy and fault runs</p></article></div><details class="results-details"><summary>Read the research limits <span aria-hidden="true">＋</span></summary><div><p>The 116 eligibility cases and retrieval questions were selected and reviewed by one person. The classifier result is not population accuracy. The saved CPSC phone-query subset has only two clear handset notices; the manufacturer lane has four saved pages. Individual device applicability is unverified.</p><p>Drift playback uses artificial input changes; real accuracy loss is not measured. Recovery is a local logical-fault test, not production availability. AI-suggested smartphones, unverified, are excluded from the reference labels.</p><p>Full results: <a href="/results" target="_blank" rel="noopener">Open the saved results summary ↗</a></p></div></details></div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap"><span class="brand-foot">RESOLVE AI <span>•</span> RESEARCH PROTOTYPE</span><span>__PAGE_TITLE__</span><span>No repair instructions are generated.</span></div></footer>
+  </div></div>
+</body>
+</html>

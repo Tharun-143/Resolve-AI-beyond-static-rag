@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "selected_model": "tfidf_centroid",
+  "selected_validation_macro_f1": 0.5907692307692308,
+  "selected_final_test_macro_f1": 0.7939444911690496,
+  "selected_final_test_accuracy": 0.8,
+  "final_test_n": 35,
+  "policy_sha256": "137f9b87efde8e4b0493949fdad859ca8c5eb8fec11a903307358b469f6b387c",
+  "test_sha256": "a957b294e1535be97ddae55cf0743c833e3277697503f0e9e458de79c63ebe07",
+  "limitation": "Selected challenge sample with one human reviewer; not population accuracy."
+}

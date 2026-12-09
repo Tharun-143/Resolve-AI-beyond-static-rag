@@ -1,0 +1,16 @@
+{
+  "status": "FROZEN_BEFORE_TEST",
+  "target": "smartphone_handset_eligibility",
+  "selected_model": "tfidf_centroid",
+  "selection_metric": "validation_macro_f1",
+  "validation_scores": {
+    "majority": 0.20833333333333334,
+    "tfidf_centroid": 0.5907692307692308,
+    "tfidf_logistic": 0.20833333333333334
+  },
+  "abstention_policy": "tfidf_centroid abstains only when both cosine scores are zero",
+  "probability_calibration": "Not applicable to selected cosine classifier; scores must not be reported as probabilities",
+  "limitation": "One human reviewer; small stratified challenge validation set; no population accuracy claim",
+  "validation_sha256": "4bef7bbeb3659d91a5266ddfc7933ba3f090b35802d14bde291d723d52fecba8",
+  "split_sha256": "864e1845f7b5fe2628a9542bcd376ba90343f25ecda8bafebb3f2c213b2fa42f"
+}

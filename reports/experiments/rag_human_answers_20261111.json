@@ -1,0 +1,20 @@
+{
+  "status": "USER_REVIEWED",
+  "reviewer": "Tharun A",
+  "review_note": "User reviewed the two linked official CPSC notices in chat on 11 November 2026. R01 was marked NONE because neither notice attributes overheating specifically to charging. R03 and R04 require details in notice 17011.",
+  "queue_sha256": "a9fe1e6d94d58f89e7fb8dafb6d3d69065073b76262821d7ba6f3a87f02ec275",
+  "answers": {
+    "R01": "NONE",
+    "R02": "BOTH",
+    "R03": "17011",
+    "R04": "17011",
+    "R05": "NONE",
+    "R06": "NONE",
+    "R07": "NONE",
+    "R08": "NONE",
+    "R09": "NONE",
+    "R10": "NONE",
+    "R11": "NONE",
+    "R12": "NONE"
+  }
+}

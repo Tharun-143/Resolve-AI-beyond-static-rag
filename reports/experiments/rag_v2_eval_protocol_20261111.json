@@ -1,0 +1,30 @@
+{
+  "status": "FROZEN_BEFORE_HUMAN_REVIEW",
+  "frozen_at_utc": "2026-11-11T16:18:25.5848563Z",
+  "input_sha256": {
+    "data/curated/manufacturer_programs_v3_20261111_manifest.json": "ff85ffdaec3bb454f6e3478079feb96c0f6cbcb3d9fe6c54a3f1e6e7ff3ce57f",
+    "reports/experiments/rag_v2_review_queue_20261111.json": "7cf6907dabd80e5e91cb722a857d563f5c40f4aa3b2bd53ec5cdb0568f9c927b",
+    "data/curated/manufacturer_programs_v3_20261111.json": "04c4b0effe241bb4bd1b21bdecf32c3fa7214f2d19f5aa8ac214a0e52a25bf26",
+    "data/raw/cpsc_recalls/20261026T174241Z/recalls.json": "0b569841cc3c30f4744dc5afd01fde1fdb71788db8862f57eef7b18a2f665164"
+  },
+  "code_sha256": {
+    "scripts/evaluate_rag_v2_review.py": "d4ab4403a9e3828e7661756d555302e1b1f8d351631183aec9c02e6b2e19e2b2",
+    "resolve_ai/rag.py": "5770c9431593fd6eacf837ea615286f46d7762eee607eea4003fe87d16d14deb",
+    "resolve_ai/rag_evaluation_v2.py": "3ef103dbf17fe15b7d810b7a96a8d3fdf2ec92a4aebc577418022d05b1e9c7a7",
+    "resolve_ai/grounding.py": "04a85f3d26eb405564cac9b3549c3bfe1eed4cf53f319ceaa5dd77dd2a7fbd4e",
+    "resolve_ai/retrieval.py": "0c808cd0e7fc8562b878ba40220f884e9d8acffa60c9b06cabb0f524cbe883b9",
+    "resolve_ai/manufacturer_evidence.py": "257d0476b41fbf6aea5e343fd54f269229a59d343989a082034850f30de17cd5",
+    "resolve_ai/rag_v2.py": "442f8f76f89269cf6fb273f85ea6ef7a0e1a815edd61027ba309bace0bca32a0"
+  },
+  "metrics": [
+    "mean_recall_at_3",
+    "mean_reciprocal_rank",
+    "mean_precision_at_returned_on_answerable",
+    "unanswerable_abstention_rate",
+    "false_citation_count",
+    "exact_field_claim_support_rate",
+    "citation_identity_rate"
+  ],
+  "comparison": "No retrieval always abstains; score recall and manufacturer lanes separately",
+  "limitation": "Small selected query set, two related CPSC notices and four manufacturer pages; one reviewer; not a broad quality estimate"
+}

@@ -1,0 +1,23 @@
+{
+  "status": "UNVERIFIED_WEAK_LABELS",
+  "source_snapshot": "20261026T173834Z",
+  "source_sha256": "fa6efdea86eb037b13cdcbd2f266f6d261819ad82782c9ac0f408bc32a088812",
+  "candidate_index_sha256": "39fd48f5f140361008d2d43c894f0e9de577884829ea5dbcc1a858f50214b47b",
+  "weak_labels_sha256": "7eae7b52a1812972df1f47649ce5bf7bc54defea7d053ef715783a902b687925",
+  "records": 1065,
+  "eligibility_counts": {
+    "uncertain": 363,
+    "no": 284,
+    "yes": 418
+  },
+  "hazard_counts_among_weak_yes": {
+    "thermal_overheating": 74,
+    "electrical_shock": 2,
+    "UNRESOLVED": 224,
+    "physical_breakage": 57,
+    "fire_smoke": 61
+  },
+  "method": "Conservative deterministic local keyword rules; no human adjudication",
+  "privacy_note": "No incident narrative, model identifier, or product description is persisted in the weak-label file.",
+  "use_limit": "Exploratory development only. Not independent reference labels, final training truth, or measured classifier accuracy."
+}

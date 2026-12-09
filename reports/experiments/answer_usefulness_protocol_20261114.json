@@ -1,0 +1,22 @@
+{
+  "status": "FROZEN_BEFORE_HUMAN_REVIEW",
+  "frozen_at_utc": "2026-11-14T15:40:22.7402322Z",
+  "file_sha256": {
+    "resolve_ai/manufacturer_evidence_v2.py": "e06f978c78f76882b0d43b64cb46e38fb2d3ce5108e74b2c26f62acbfe50f6eb",
+    "data/curated/manufacturer_programs_v3_20261111.json": "04c4b0effe241bb4bd1b21bdecf32c3fa7214f2d19f5aa8ac214a0e52a25bf26",
+    "data/raw/cpsc_recalls/20261026T174241Z/recalls.json": "0b569841cc3c30f4744dc5afd01fde1fdb71788db8862f57eef7b18a2f665164",
+    "scripts/score_blind_answer_review.py": "04ffae627539db7f67c11e77d12afa8ad25e5062d74fd1516e67f0bd447fe48f",
+    "scripts/prepare_blind_answer_review.py": "89f0496ec0e63a59b99972c51d39b706b4d77732b04b69b28cb07e36d141be82",
+    "resolve_ai/rag_v2.py": "442f8f76f89269cf6fb273f85ea6ef7a0e1a815edd61027ba309bace0bca32a0",
+    "reports/experiments/answer_usefulness_review_key_v2_20261114.json": "41e1290c703e2d9a038b864a82b30f2a108cee6a0b30946faa3c175c9ce47289",
+    "reports/experiments/answer_usefulness_review_queue_v2_20261114.json": "5d00ab13f3ee632fbbe74f9b9975908bbf86a8011900d0f9dc96151c8623b2a8"
+  },
+  "rubric": "Choose A, B, TIE, or UNSURE for the more useful answer that remains supported by the linked official source. System names hidden, citations visible.",
+  "planned_metrics": [
+    "source_bound_preferred",
+    "no_retrieval_preferred",
+    "ties",
+    "unsure"
+  ],
+  "limitation": "Four selected previously familiar questions, one reviewer; descriptive only"
+}

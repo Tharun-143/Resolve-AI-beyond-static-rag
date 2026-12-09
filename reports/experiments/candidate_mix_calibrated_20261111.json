@@ -1,0 +1,75 @@
+{
+  "status": "CHRONOLOGICAL_INPUT_MIX_MONITOR",
+  "reference_end_year": 2015,
+  "calibration_end_year": 2024,
+  "reference_support": 297,
+  "calibration_windows": [
+    {
+      "year": 2016,
+      "support": 119,
+      "js_divergence_bits": 0.074828
+    },
+    {
+      "year": 2017,
+      "support": 103,
+      "js_divergence_bits": 0.025137
+    },
+    {
+      "year": 2018,
+      "support": 90,
+      "js_divergence_bits": 0.037482
+    },
+    {
+      "year": 2019,
+      "support": 52,
+      "js_divergence_bits": 0.006492
+    },
+    {
+      "year": 2020,
+      "support": 51,
+      "js_divergence_bits": 0.014539
+    },
+    {
+      "year": 2021,
+      "support": 39,
+      "js_divergence_bits": 0.055918
+    },
+    {
+      "year": 2022,
+      "support": 49,
+      "js_divergence_bits": 0.052466
+    },
+    {
+      "year": 2023,
+      "support": 39,
+      "js_divergence_bits": 0.032588
+    },
+    {
+      "year": 2024,
+      "support": 40,
+      "js_divergence_bits": 0.038863
+    }
+  ],
+  "threshold_rule": "Maximum supported annual JS divergence in calibration years; strict greater-than alarm",
+  "threshold_js_bits": 0.074828,
+  "min_window_records": 20,
+  "persistence": 2,
+  "evaluation_windows": [
+    {
+      "year": 2025,
+      "support": 60,
+      "js_divergence_bits": 0.055167,
+      "status": "NORMAL",
+      "consecutive_above_threshold": 0
+    },
+    {
+      "year": 2026,
+      "support": 126,
+      "js_divergence_bits": 0.020755,
+      "status": "NORMAL",
+      "consecutive_above_threshold": 0
+    }
+  ],
+  "limitation": "Broad screened-candidate strata only. No verified drift-event dates, false-alarm rate, detection delay, smartphone prevalence, or accuracy-loss claim.",
+  "candidate_index_sha256": "39fd48f5f140361008d2d43c894f0e9de577884829ea5dbcc1a858f50214b47b"
+}

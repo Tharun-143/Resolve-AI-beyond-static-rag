@@ -1,0 +1,36 @@
+{
+  "status": "SYSTEM_NAME_HIDDEN_USEFULNESS_REVIEW",
+  "n_cases": 4,
+  "source_bound_preferred": 4,
+  "no_retrieval_preferred": 0,
+  "ties": 0,
+  "unsure": 0,
+  "rows": [
+    {
+      "id": "U01",
+      "choice": "A",
+      "preferred_system": "source_bound"
+    },
+    {
+      "id": "U02",
+      "choice": "A",
+      "preferred_system": "source_bound"
+    },
+    {
+      "id": "U03",
+      "choice": "B",
+      "preferred_system": "source_bound"
+    },
+    {
+      "id": "U04",
+      "choice": "A",
+      "preferred_system": "source_bound"
+    }
+  ],
+  "provenance": {
+    "protocol_sha256": "86cb5a51d4c77d774376264d2eb53f3fedbbb237824154521fb366bbd6942ed4",
+    "answers_sha256": "65ef92f46f899408479c94317c4f892983ddfdd784b0fb9a9ecc63d49461d55e",
+    "reviewer": "Tharun A"
+  },
+  "limitation": "Four selected familiar questions; system names hidden but citations visible; one reviewer. No general usefulness estimate or statistical significance claim."
+}

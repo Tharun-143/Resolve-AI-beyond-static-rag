@@ -1,0 +1,28 @@
+{
+  "status": "AWAITING_INDEPENDENT_HUMAN_RELEVANCE_REVIEW",
+  "instruction": "For each question, mark which linked source directly supports the exact model and issue. General mentions and caveats about another issue do not count. NONE means none of these saved pages supports it, not that no program exists elsewhere.",
+  "recall_sources": {
+    "16266": "https://www.cpsc.gov/Recalls/2016/Samsung-Recalls-Galaxy-Note7-Smartphones",
+    "17011": "https://www.cpsc.gov/Recalls/2017/Samsung-Expands-Recall-of-Galaxy-Note7-Smartphones-Based-on-Additional-Incidents-with-Replacement-Phones"
+  },
+  "manufacturer_sources": {
+    "pixel_7a": "https://support.google.com/pixelphone/answer/16043453?hl=en",
+    "pixel_6a": "https://support.google.com/pixelphone/answer/16340779?hl=en",
+    "pixel_4a": "https://support.google.com/pixelphone/answer/15701861?hl=en",
+    "iphone_14_plus": "https://support.apple.com/en-us/iphone-14-plus-service-program-for-rear-camera-issue"
+  },
+  "cases": [
+    {"id": "C01", "lane": "recall", "query": "Which official notice covers a Galaxy Note7 sold before September 15, 2016?", "model": "Galaxy Note7"},
+    {"id": "C02", "lane": "recall", "query": "Which notice covers a Galaxy Note7 received as a replacement after the earlier recall?", "model": "Galaxy Note7"},
+    {"id": "C03", "lane": "recall", "query": "Which notice describes a Galaxy Note7 lithium-ion battery fire or burn hazard?", "model": "Galaxy Note7"},
+    {"id": "C04", "lane": "recall", "query": "Does either notice cover a Samsung Galaxy Note8 that caught fire?", "model": "Galaxy Note8"},
+    {"id": "C05", "lane": "recall", "query": "Which handset recall covers a sparking USB phone charging pad with no phone model?", "model": null},
+    {"id": "M01", "lane": "manufacturer", "query": "Is there a Google repair program for unexpected Pixel 7a battery swelling?", "model": "Pixel 7a"},
+    {"id": "M02", "lane": "manufacturer", "query": "Does Google describe a battery performance program for Pixel 6a?", "model": "Pixel 6a"},
+    {"id": "M03", "lane": "manufacturer", "query": "Does Google have a Pixel 4a battery performance update page?", "model": "Pixel 4a"},
+    {"id": "M04", "lane": "manufacturer", "query": "Is an iPhone 14 Plus rear camera preview issue described by an Apple service program?", "model": "iPhone 14 Plus"},
+    {"id": "M05", "lane": "manufacturer", "query": "Is a cracked Pixel 4a screen itself covered by this battery service program?", "model": "Pixel 4a"},
+    {"id": "M06", "lane": "manufacturer", "query": "Is there a swollen battery service program on this iPhone 14 Plus camera page?", "model": "iPhone 14 Plus"},
+    {"id": "M07", "lane": "manufacturer", "query": "Does the Pixel 7a battery page offer a rear camera repair program?", "model": "Pixel 7a"}
+  ]
+}

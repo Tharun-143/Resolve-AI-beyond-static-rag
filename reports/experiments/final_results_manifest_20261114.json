@@ -1,0 +1,67 @@
+{
+  "status": "RESULTS_PACKAGE_GENERATED",
+  "matplotlib_version": "3.10.7",
+  "inputs": {
+    "classifier": {
+      "path": "reports/experiments/eligibility_baselines_final_test_20261111.json",
+      "sha256": "a957b294e1535be97ddae55cf0743c833e3277697503f0e9e458de79c63ebe07"
+    },
+    "resources": {
+      "path": "reports/experiments/eligibility_selected_model_resource_20261111.json",
+      "sha256": "8b0cee14a69688d8aeccc4320582fabe5f2a55be4bcc7e86d3585b9e52df576e"
+    },
+    "recall": {
+      "path": "reports/experiments/rag_v2_human_review_evaluation_20261111.json",
+      "sha256": "3d4b487be78fa93cf0cfb1767c5f9453469ab34ef07510307612c7ef5896c9a1"
+    },
+    "manufacturer_v1": {
+      "path": "reports/experiments/rag_v2_human_review_evaluation_20261111.json",
+      "sha256": "3d4b487be78fa93cf0cfb1767c5f9453469ab34ef07510307612c7ef5896c9a1"
+    },
+    "manufacturer_v2": {
+      "path": "reports/experiments/manufacturer_v2_human_review_evaluation_20261111.json",
+      "sha256": "32fcbf7b773723d379e6e23ef507124df637fb8e0dfffd3b1d8f439f70845aaa"
+    },
+    "usefulness": {
+      "path": "reports/experiments/answer_usefulness_result_20261114.json",
+      "sha256": "e28abcab842c8e59d329ece4fdf61e7738d837a2a52c1547361d6f82460ca900"
+    },
+    "drift": {
+      "path": "reports/experiments/candidate_mix_calibrated_20261111.json",
+      "sha256": "6bd43a801d3b085b665538e26ce439c24ad8f5ed301596b8ebb38e5405c341ff"
+    },
+    "monitor_comparison": {
+      "path": "reports/experiments/monitor_policy_comparison_20261111.json",
+      "sha256": "842d97b436ac09628796a7d47155c499a716915964831d0dde478d7773f85b0d"
+    },
+    "recovery": {
+      "path": "reports/experiments/recovery_fault_matrix_v2_20261114.json",
+      "sha256": "361d39563f678be22e14e4a743b7297f9fede8a9618098ce57bd5c1db1bdfa80"
+    }
+  },
+  "outputs": {
+    "table": {
+      "path": "reports\\experiments\\final_results_20261114.md",
+      "sha256": "80b5302ce525ae7b3a44a082eb2ddd36eba7339c282c2e93d8b02a9fc9b0de57"
+    },
+    "figures": {
+      "classifier": {
+        "path": "reports\\figures\\classifier_20261114.png",
+        "sha256": "243de290b0925aaed57de6e4646c14a196423ccd40f25d59b52734b70c9d5be2"
+      },
+      "retrieval": {
+        "path": "reports\\figures\\retrieval_20261114.png",
+        "sha256": "7363fc40b792351d44b75724db6b0ac5853e3a72fdba5327381e525fda26ba4c"
+      },
+      "drift": {
+        "path": "reports\\figures\\drift_20261114.png",
+        "sha256": "b6e14b0f577352456568dfae626dab409c80bb80c02b54ff165890c2914632b6"
+      },
+      "recovery": {
+        "path": "reports\\figures\\recovery_20261114.png",
+        "sha256": "91b56c747e38aabd3d2c04ba52edbed427e19faf6720ef5143552e2de6f5cee8"
+      }
+    }
+  },
+  "note": "Static figures show saved aggregate results only; no inferential error bars due to tiny selected samples."
+}

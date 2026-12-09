@@ -1,0 +1,735 @@
+[
+  {
+    "source_id": "pixel_7a",
+    "publisher": "Google",
+    "source_type": "MANUFACTURER_SERVICE_PROGRAM",
+    "model": "Pixel 7a",
+    "published_at": "2025-04-23",
+    "official_url": "https://support.google.com/pixelphone/answer/16043453?hl=en",
+    "retrieved_at_utc": "2026-11-11T16:07:48.973571+00:00",
+    "source_sha256": "4b1ba3294c8d4fdef724ebb1319c01b2099e5b477627b9fc832b41857c6e45a7",
+    "chunks": [
+      {
+        "field": "H1",
+        "text": "Extended Repair Program for Pixel 7a",
+        "chunk_sha256": "e663de8c7641000de97ed2dd235a257016099c42f3d5048f41f088ccbb215737"
+      },
+      {
+        "field": "H2",
+        "text": "Summary of Program",
+        "chunk_sha256": "f761d41b09bfd0e75703cce710667593bd1afe0f145d6bf3c2c3d328180eaf6d"
+      },
+      {
+        "field": "P",
+        "text": "Google has determined that certain Pixel 7a phones may experience unexpected battery swelling. To ensure our customers have the best possible experience with Google products, some Pixel 7a devices (“Impacted Devices”) may be eligible for a repair (battery replacement) at no charge or another form of appeasement option from Google (options are limited by country and warranty status). Eligibility and specific options are subject to terms and conditions.",
+        "chunk_sha256": "2b00d17e805058d1e85aa6040b001f98828cd2234fcd5b3c5cdca34a97090f16"
+      },
+      {
+        "field": "P",
+        "text": "Google is offering an extended repair program. This program provides support coverage for affected devices. Coverage lasts for 3 years after the original retail-purchase date.",
+        "chunk_sha256": "80faa390fa527687f31b80c6a575be08093caddbb794e864de6b7b6d0fa63d90"
+      },
+      {
+        "field": "P",
+        "text": "Not all Pixel 7a devices are impacted by unexpected battery swelling, therefore if your device is not impacted, you will not be eligible for a repair or other options.",
+        "chunk_sha256": "a91f0e2ce5bf82a0afe7227ae287c68cd2e44656eea48ee4843d0a5756d87e7b"
+      },
+      {
+        "field": "P",
+        "text": "Check if your Pixel 7a is eligible",
+        "chunk_sha256": "aef269fd9d8449f73fa0bc44969147782800fe50ba0ca736c2ddb21f4854aeac"
+      },
+      {
+        "field": "H3",
+        "text": "Symptoms of battery swelling in Pixel 7a devices",
+        "chunk_sha256": "f58368262cec42c45adcce302d5444b789daf2fec5ac83031f856f9f4eea925c"
+      },
+      {
+        "field": "P",
+        "text": "Users affected by this issue may experience the following:",
+        "chunk_sha256": "1bddef126d9bb790744d69e1baa13e64a002151fc52a28201cd5beaf061cc986"
+      },
+      {
+        "field": "LI",
+        "text": "Visible swelling of the device. The phone may appear thicker than usual, or the back cover might be bulging.",
+        "chunk_sha256": "9ad459fb697120039ea60a10b5fdb22dc20e7739edba7cb8459f07326a3a5d97"
+      },
+      {
+        "field": "LI",
+        "text": "Phone cover bulging or separating from the device. This is noticeable by gaps or openings along the edges of the phone.",
+        "chunk_sha256": "633d70562cb2a35b021c6d50438e84b1732a5658b0970375d115b0924ec6491e"
+      },
+      {
+        "field": "LI",
+        "text": "The phone's battery is draining significantly faster than usual, even with minimal use, or fails to charge.",
+        "chunk_sha256": "91dea1994c3347efb0111fdb2036cbbcdbbdbb9d7126ef478747cd5ef694c3f2"
+      },
+      {
+        "field": "H2",
+        "text": "Battery replacement at no charge for individual end-user owners of Impacted Devices",
+        "chunk_sha256": "3c2460cee48c63078a2f3f6fedefa914718592e557f3f10a6141781abcadc32b"
+      },
+      {
+        "field": "P",
+        "text": "Important: If your Pixel 7a device exhibits other forms of damage, like liquid damage, exposure to sharp objects, or excessive force, it may not qualify for a battery replacement at no charge. If your phone has out-of-warranty damage, such as display or coverglass cracks, then there may be a fee to repair your phone. Before we start any repairs, we'll provide a cost estimate. You then have the option to proceed with the repair or have your device returned to you.",
+        "chunk_sha256": "5aa71018c601002c5047b8b0dfc7399c35a7f58f41dc0ecc10b9fc11f021941d"
+      },
+      {
+        "field": "P",
+        "text": "Eligible and Impacted Pixel 7a devices can receive one battery replacement at no charge through our battery replacement program. This involves an initial eligibility check and physical inspection. Check your eligibility by visiting our registration page.",
+        "chunk_sha256": "4aadf94556299b59ecfeb4096c1e91b1810d0d927adcbab6c25a794b19bc5909"
+      },
+      {
+        "field": "P",
+        "text": "Even if an Impacted Device is eligible for a battery replacement at no charge, upon receipt, a physical inspection of your phone is conducted before starting the repair to verify that the phone is in suitable condition for repair.",
+        "chunk_sha256": "3338f7dbd78b4eb2e8157ceef5b06a0567fd077533c868c66fbc9fb076d1651d"
+      },
+      {
+        "field": "P",
+        "text": "Battery replacement doesn't extend the standard warranty coverage of your Pixel 7a. Your warranty will expire on the date it was originally set to expire, regardless of the battery replacement.",
+        "chunk_sha256": "236320f9c28fab056dfb52dfcdefe04d4a86e5b50f8f91282228bb09a3d3817d"
+      },
+      {
+        "field": "P",
+        "text": "Battery replacement is only available in eligible locations and while battery supplies last. Battery replacement is available at walk-in repair centers in the following locations:",
+        "chunk_sha256": "5c869c30e852b171fcc730a462a948762cc9779dc76568214235b1569c8c1803"
+      },
+      {
+        "field": "LI",
+        "text": "United States (Mail in repair option available)",
+        "chunk_sha256": "4549e692e559a83248686ad5e4b4bf578647f137feebe961e70cbe029d102781"
+      },
+      {
+        "field": "LI",
+        "text": "India (Mail in repair option available)",
+        "chunk_sha256": "7ce1b7039459d61bf0856d40b2a88e8cc425e171aa336f9cbb384e64d2e09115"
+      },
+      {
+        "field": "P",
+        "text": "If the mail-in replacement option is not available in your location and visiting a walk-in center to get your battery replacement is not your preferred choice or not available in your location, you can visit our registration page to claim one of the other appeasement options listed below (options are limited by country and warranty status).",
+        "chunk_sha256": "67e5adb9631c43926b989445884d2f3440b3a3b9e6b5270e5ae6e80c404c67ee"
+      },
+      {
+        "field": "H3",
+        "text": "Appeasement options",
+        "chunk_sha256": "5ebd64b39abd95f34615baa2acc3763e043997863ebdd291049fc02056cd8550"
+      },
+      {
+        "field": "P",
+        "text": "Carefully select your appeasement option as after you choose, you can't change it.",
+        "chunk_sha256": "693be3d380608f1f54139c4981b3a53b1d5ffe5692d0024b6be5a852de056a26"
+      },
+      {
+        "field": "P",
+        "text": "Out of warranty appeasement options (not available in India, Japan, and the United States where both mail-in and walk-in services are available):",
+        "chunk_sha256": "872ff8b21debbb8e359d5fb79f0578938b8dc2aea4f3ed5ca5554408413eede1"
+      },
+      {
+        "field": "LI",
+        "text": "$200 USD (converted to your local currency) payment.",
+        "chunk_sha256": "ba520acae1585a211fd0800e93f54b5019d56aa890ab5742d2d2709f6151ad57"
+      },
+      {
+        "field": "LI",
+        "text": "$300 USD (converted to your local currency) Google hardware discount code applicable towards the purchase of another Pixel phone on the Google Store (as available).",
+        "chunk_sha256": "2388abe720fefd90ca19c4a2612b58130dec870cc7654b1fb058f9631a25ada9"
+      },
+      {
+        "field": "P",
+        "text": "Under warranty appeasement options (not available in India, Japan, and the United States where both mail-in and walk-in services are available):",
+        "chunk_sha256": "8983b30451a93e7ffeb48ab11fc00b7c22865fa8ef18212b83c938235a35c60a"
+      },
+      {
+        "field": "LI",
+        "text": "$456 USD (converted to your local currency) payment.",
+        "chunk_sha256": "e8b9ccf16622c859df96953c5ef4bac767265546e10c30f2f0632856c98c7b84"
+      },
+      {
+        "field": "H2",
+        "text": "Terms and Conditions",
+        "chunk_sha256": "34e6faf15abddcd4b73e84117be7debf724f4ab10110bbef9fc5c6ed7eb0da60"
+      },
+      {
+        "field": "LI",
+        "text": "Only some Pixel 7a devices are impacted by unexpected battery swelling and eligible for repair or other options - you can check your eligibility here.",
+        "chunk_sha256": "b67f2709422b08f3240d491c72f936374e99ac17d580cd1d57cfabc2debff9c9"
+      },
+      {
+        "field": "LI",
+        "text": "Eligibility is limited to consumers who purchased their devices in Australia, Canada, India, Japan, Malaysia, Singapore, Taiwan, the United States of America (incl. Island territories and Puerto Rico), the United Kingdom, Switzerland and EEA countries.",
+        "chunk_sha256": "7c78662c4ac03c10214de926082c074f3777b44429625a2cf6b62dccbf48af0d"
+      },
+      {
+        "field": "LI",
+        "text": "If your country is not listed, the Extended Repair Program for Pixel 7a is not available. Please visit the Pixel Help Center for assistance with other Pixel-related issues.",
+        "chunk_sha256": "67339d2eb28001e5e474adf911f5f897db564fd9d4ad1e43955e3e7c92041d9f"
+      },
+      {
+        "field": "P",
+        "text": "Repair or other options are available exclusively for individual end-user consumers of Impacted Devices only (retailers, wholesalers, or owners of bulk devices other than for personal use are not eligible) that were purchased by or on behalf of that individual consumer.",
+        "chunk_sha256": "5158aac96570d149542ee6c39dcc14d74cbbb5d89d02fc64f9c7abeee7bdb39e"
+      },
+      {
+        "field": "P",
+        "text": "Available options are subject to regional limitations and may vary based on your location. You may select one option per device after eligibility is confirmed. Proof of ownership may be required when claiming your repair or other options. Repair options may not be available in all countries, as required by law. Battery repair is only available while battery supplies last. Certain devices where Google has previously provided a battery replacement at no charge may not be impacted and are not eligible for these appeasement options.",
+        "chunk_sha256": "fddffbb2e0a1478557825e33d77aac3d335e91fd299dbaea490f59daceafae21"
+      },
+      {
+        "field": "P",
+        "text": "Payment amounts may vary based on the daily exchange rate, at the time of conversion. The final amount will be calculated using the exchange rate in effect at the time you select your option. Local currency availability for cash payments may vary. In cases where your local currency is unavailable, transactions may be processed and displayed in an alternative currency such as USD, GBP, or EUR. Payments may be processed by third-party service providers, their respective terms and privacy policies apply.",
+        "chunk_sha256": "683fdf50b5ecd4cc496085b07644a1d33195f0b0c787f131cb7bfd6676845267"
+      },
+      {
+        "field": "P",
+        "text": "Google Store Hardware Discount codes are valid for one year after the code has been issued. Discount code is valid only for purchases of Pixel phones and cannot be used to purchase other products. Google Store Hardware Discount can be combined with other promotional codes or offers. Product selection and availability are subject to change. Review Google Store Terms of Sale and the additional Promotional Code Terms for more information. Other terms and conditions may apply.",
+        "chunk_sha256": "9f1485e0a0f340e2581dc0feb245a54ba9cd3b35f2272ee43eed1beef1edd9b9"
+      },
+      {
+        "field": "P",
+        "text": "Making a claim under this program may fully satisfy warranty terms. This Extended Repair Program for Pixel 7a provides additional benefits beyond the rights available to you under statutory law in the country where you purchased the device. You may have statutory rights available to you under laws of the country where you purchased the device. If available to you, you may alternatively make a claim pursuant to those. Choosing to participate in this program does not prevent you from also pursuing available statutory rights.",
+        "chunk_sha256": "77130ee264963877159a656a1e47904daef6bc015954b3059853554ab1bb2491"
+      },
+      {
+        "field": "H2",
+        "text": "Frequently asked questions",
+        "chunk_sha256": "e956a9404b467e6b372e082d28cb9d4710af764c2fa5e56a415211e12166be0e"
+      },
+      {
+        "field": "P",
+        "text": "Please get in touch with a member of our support team for additional support.",
+        "chunk_sha256": "d3f08e7ec7581163f3983268d4c5223abae01043fa8bbb15f3506cf60050eb3d"
+      },
+      {
+        "field": "P",
+        "text": "Battery replacement is available at walk-in repair centres in the United States, Canada, United Kingdom, Germany, Japan, Singapore, India, Australia, and France. Mail-in repair is also available for customers in the United States and India.",
+        "chunk_sha256": "92f303c78d999f30032db018b86eaf141dceb25d0213462697989ca089a94dff"
+      },
+      {
+        "field": "P",
+        "text": "Battery replacement is only available in these eligible locations and while battery supplies last. Users in other eligible countries may be eligible for other appeasement options.",
+        "chunk_sha256": "49d40283968597e0787b23e3b58575ed9e0ba2786b18ac7a0c9e384a3a170bf5"
+      },
+      {
+        "field": "P",
+        "text": "The Extended Repair Program for Pixel 7a is only available to users with a current residence in Australia, Canada, India, Japan, Malaysia, Singapore, Taiwan, the United States of America (incl. Island territories and Puerto Rico), the United Kingdom, Switzerland and EEA countries.",
+        "chunk_sha256": "3b1e414c1bba5c3e0661461a4932620769923b4f574213b91bbba246f94d6a14"
+      },
+      {
+        "field": "P",
+        "text": "Yes, repair or appeasement options are available for individual end-user owners of all Impacted Devices (subject to Terms and Conditions). Available options vary by country and warranty status.",
+        "chunk_sha256": "df232cb71a455f27df271cb385988bad754b157bf6a84be06acbf6eba3189160"
+      },
+      {
+        "field": "P",
+        "text": "The options available to eligible users depend on your country and warranty status. You can find a general overview here. To see your individual options, check your eligibility.",
+        "chunk_sha256": "5a215517e6a44c4b32fa698c6b38099685a492a52a3e25b71aa658e0262f1638"
+      },
+      {
+        "field": "P",
+        "text": "If your device is working normally and does not show symptoms of battery swelling, you do not need to stop using it. Not all Pixel 7a devices are impacted by unexpected battery swelling. To find out if your device is affected visit our registration page. Among those affected, not every device will show symptoms related to battery swelling, as they may only develop over time.",
+        "chunk_sha256": "4b1c97f666ec84d3032ebbc0f702a7bacc88ff312ff8c89db71134ad1ed7d771"
+      },
+      {
+        "field": "P",
+        "text": "If your Pixel 7a is affected, we recommend a battery replacement, if available. As always, if your device exhibits symptoms, or has other damage such as damaged enclosure, a cracked screen or some other form of physical damage, we recommend you stop using the device.",
+        "chunk_sha256": "a72af5280e4272f056b37050e1a8103c6d24b38610260fa36e80b90fe159f847"
+      },
+      {
+        "field": "P",
+        "text": "Follow local transportation guidance as usual. In general, rechargeable lithium-ion batteries are allowed in carry-on baggage but are prohibited from checked luggage. Please see the FAA's PackSafe for Passengers web page for more information.",
+        "chunk_sha256": "4bd96bbfd4f5e844104e7a63dd221b81a2a4a790a2fe2794c738b79211f5cda9"
+      },
+      {
+        "field": "P",
+        "text": "You will not be required to return your device. As always, if your device exhibits symptoms, or has other damage such as damaged enclosure, a cracked screen or some other form of physical damage, we recommend you stop using the device. Please dispose of it responsibly. For more information on recycling your phone, visit g.co/pixel/recycle.",
+        "chunk_sha256": "9c79cb4dc65087c42b36bf153899e9996921e6199e6b170cd489ffce5b71cf79"
+      },
+      {
+        "field": "P",
+        "text": "Important: You will not be eligible for a free battery replacement if you have already received a cash or hardware discount code appeasement as part of the Extended Repair Program for Pixel 7a.",
+        "chunk_sha256": "8c3b1eb23547d21abd4b4803d696e3d28a412fe2c14ed69f14e0f464720d5af6"
+      }
+    ]
+  },
+  {
+    "source_id": "pixel_6a",
+    "publisher": "Google",
+    "source_type": "MANUFACTURER_SERVICE_PROGRAM",
+    "model": "Pixel 6a",
+    "published_at": "2025-07-02",
+    "official_url": "https://support.google.com/pixelphone/answer/16340779?hl=en",
+    "retrieved_at_utc": "2026-11-11T16:07:50.663856+00:00",
+    "source_sha256": "9092d93a56882fdc95339d1d0495f1307a8b690715f8dc40cbe03a7b96cdeaa3",
+    "chunks": [
+      {
+        "field": "H1",
+        "text": "Pixel 6a Battery Performance Program",
+        "chunk_sha256": "c1859647f501420098e3f4bd7eb7bd4fe930f517ec17676bc213a180a2be07cb"
+      },
+      {
+        "field": "H2",
+        "text": "This program ended on July 8, 2026",
+        "chunk_sha256": "3b706a0353c35b7899b37c51eb59ee7b7cdf8cb4c5c1fe7665d934f4769f2135"
+      },
+      {
+        "field": "H2",
+        "text": "Summary of program",
+        "chunk_sha256": "2879b0591745026dfe49ba73c14ec357f1e90c91b5b3c5e37ea5ad634373012d"
+      },
+      {
+        "field": "P",
+        "text": "Google has determined that certain Pixel 6a phones (“Impacted Devices”) require a mandatory software update to reduce the risk of potential battery overheating which could pose a risk to users. The update will enable important battery management features that will reduce battery capacity and charging performance on Impacted Devices after the battery reaches 400 charge cycles.",
+        "chunk_sha256": "e03f354700434293d2758b75ac043de34c8327363861562d7a232cdabc508047"
+      },
+      {
+        "field": "P",
+        "text": "All Pixel 6a devices will receive a mandatory automatic software update to Android 16, with roll out starting July 8 2025, but only Impacted Devices will receive the battery management features. Some users will see changes sooner than others, because the battery management features activate only after an Impacted Device reaches 400 charge cycles.",
+        "chunk_sha256": "4880beafdb66705919d6623ab1e2541addd895c740cd32cb3ea418c88e15f6ff"
+      },
+      {
+        "field": "P",
+        "text": "Not all Pixel 6a devices are impacted by the reduction in battery capacity and charging performance. If your device is not impacted, your battery management features will remain the same as before, and you will not be eligible for these support options under this program.",
+        "chunk_sha256": "4f249997770ac83759186ae7bf8482ff47fbb5dbc565e873afbe530c13570f67"
+      },
+      {
+        "field": "P",
+        "text": "Pixel phones, like other smartphones on the market, use rechargeable lithium-ion batteries. These batteries are consumable components that may experience performance, capacity, or runtime degradation as they are used. That’s why we recommend that you consider replacing your battery if you notice a decrease in your battery’s capacity or runtime.",
+        "chunk_sha256": "59a298b7be4741ba3c33567d2e18c9c50a854718b79346d5304034c0ee79ffcf"
+      },
+      {
+        "field": "P",
+        "text": "Changes coming to your device's battery management",
+        "chunk_sha256": "40cb3c7d352df4402b654b1d1788c5e35ed629806b07bbbfe4cd11ad9e87c0a3"
+      },
+      {
+        "field": "P",
+        "text": "Starting July 8, 2025, your Pixel 6a will automatically receive a mandatory software update to Android 16. This update is necessary to address a potential battery overheating risk in certain Pixel 6a devices which could pose a risk to users. These changes will ONLY activate if (1) you have an Impacted Device and (2) once your phone's battery has completed 400 charge cycles.",
+        "chunk_sha256": "71e9e35157b00bd53bd92868a90c6f20e86d57e8befdf3b837f73bea55833483"
+      },
+      {
+        "field": "LI",
+        "text": "The update will download automatically for all Pixel 6a users starting July 8, 2025. After the software update is downloaded, your device will restart automatically to apply the update.",
+        "chunk_sha256": "0dba372478276bea9834b755f119f3c74b9c0e65f9e7c88bf4d6985d4263f3b0"
+      },
+      {
+        "field": "LI",
+        "text": "For Impacted Devices, the update includes new battery management features to reduce the risk of potential battery overheating, but these changes will only activate after your battery reaches 400 charge cycles. Until your battery reaches this point, you will not experience the battery-related changes and the new features will remain inactive, even though the update is installed.",
+        "chunk_sha256": "8ce3f1e5148e261821e7caabb83038439a8625420718cbacf64811d26edec860"
+      },
+      {
+        "field": "LI",
+        "text": "A reminder notification will be sent to Impacted Devices when your battery reaches 375 cycles.",
+        "chunk_sha256": "93b785e416a6170937b6c05bbe539cd7f91fb3e7d10825b3d71f1b1ec7842205"
+      },
+      {
+        "field": "LI",
+        "text": "After the battery management features activate (at 400+ cycles), users of Impacted Device may notice the battery may last for shorter periods between charges. Users of Impacted Devices may also notice other changes, like reduced charging performance or short-term changes to how the battery-level indicator on your phone shows your battery capacity as your phone learns its revised battery capacity.",
+        "chunk_sha256": "8d2064f1627e1d3e58c1eb28b959fc93aa792521abae846dfd6107aef4cf4b49"
+      },
+      {
+        "field": "P",
+        "text": "If you own a Pixel 6a, you can manually download the latest software update starting on July 8, 2025. Otherwise, the software update will be automatically downloaded to your device when the software is released and your device is charged and connected to the internet. Learn how to check and update your Android version.",
+        "chunk_sha256": "483c5b4643c60ab2a44749c8bc82e0b31fe28e7d06b79271ee0771d66b443b43"
+      },
+      {
+        "field": "P",
+        "text": "Not all Pixel 6a devices will experience these changes. Only specific Pixel 6a devices, identified as Impacted Devices, will experience these battery management changes after their battery reaches 400 charge cycles. The software update does not impact any other Pixel phone models, such as Pixel 6 or 6 Pro.",
+        "chunk_sha256": "71742109100690f21f4939a8a6f4f9625e021e47d2047c176b1a5f29690d6c9c"
+      },
+      {
+        "field": "H2",
+        "text": "Battery replacement at no charge and other support options for individual end-user owners of Impacted Devices",
+        "chunk_sha256": "41684c060540858751d9b9dde344fa7a94bde8c30f71d293e244ad549ac38d6b"
+      },
+      {
+        "field": "P",
+        "text": "If your Pixel 6a is an Impacted Device, you may be eligible for a battery replacement at no charge.",
+        "chunk_sha256": "5dcf40889828fad6f9ed598627b17411276d39a15d337631d951e910fc8ffe9f"
+      },
+      {
+        "field": "P",
+        "text": "Battery replacement is available:",
+        "chunk_sha256": "d658117bd7672524aa0846c26f533e1da0028fce8624dd1bf0305f4715406347"
+      },
+      {
+        "field": "LI",
+        "text": "At walk-in repair centers in the United States, Canada, United Kingdom, Germany, Singapore, Japan, Australia, India, and France.",
+        "chunk_sha256": "4445614b0a894848950f24c927100e42d781ee6cd6d75b4ee6c5b6f2b51a0aaa"
+      },
+      {
+        "field": "LI",
+        "text": "Via mail-in repair for customers in the United States and India.",
+        "chunk_sha256": "6db6cac950b250068ee07453a7d6a9866d827e4ab9975b37719a777ec1d85769"
+      },
+      {
+        "field": "P",
+        "text": "Battery replacement is only available in eligible locations and while battery supplies last.",
+        "chunk_sha256": "865673061a59528067543afa6cdfe8aa366a0dc0e02ea86715071e94833761e8"
+      },
+      {
+        "field": "P",
+        "text": "The battery replacement program provides one battery replacement at no charge for eligible Pixel 6a devices following an initial eligibility check and physical inspection of your device. Initial eligibility is determined based on whether the phone is an Impacted Device.",
+        "chunk_sha256": "560721fd753324d48909a80956fc56e515c787959ef65d8077679cd187fa0552"
+      },
+      {
+        "field": "P",
+        "text": "If your Pixel 6a is eligible and you registered for a battery replacement, you can choose mail-in repair in the United States and India only, or take it to a walk-in repair location in the United States, Canada, United Kingdom, Germany, Singapore, Japan, and India. Additional battery replacement capability is expected in Japan, France, some other parts of Europe, and Australia.",
+        "chunk_sha256": "49827125daee914515b61cc7d4d540b5c433d46d8df737a758e07236cc03715f"
+      },
+      {
+        "field": "P",
+        "text": "Even if an Impacted Device is eligible for a battery replacement at no charge, upon receipt, a physical inspection of your phone is conducted before starting the repair to verify that the phone is in suitable condition for repair.",
+        "chunk_sha256": "3338f7dbd78b4eb2e8157ceef5b06a0567fd077533c868c66fbc9fb076d1651d"
+      },
+      {
+        "field": "LI",
+        "text": "If your Pixel 6a device exhibits other forms of damage, like liquid damage, exposure to sharp objects, or excessive force, it may not qualify for a battery replacement at no charge under this program.",
+        "chunk_sha256": "da30f8e1c26de3259c4307109d2ccfdaa833ef46329c1f2c6dff68712f17d664"
+      },
+      {
+        "field": "LI",
+        "text": "If your phone has out-of-warranty damage, such as display or cover glass cracks, then there may be a fee to repair your phone. Before we start any repairs, we'll provide a cost estimate. You then have the option to proceed with the repair or have your device returned to you.",
+        "chunk_sha256": "86807ec7a2af7383c124913fa8766eecb534da8870ac667a856bee2eb3c98139"
+      },
+      {
+        "field": "P",
+        "text": "If your Impacted Device is not eligible for a battery replacement at no charge following physical inspection, you will be redirected to select a different support option based on availability.",
+        "chunk_sha256": "aab8960131b76ed5d8b1964c8895e6e69168d1f30df6aa1bf00e071a02f99c9f"
+      },
+      {
+        "field": "P",
+        "text": "Subject to any other local consumer rights which may apply, battery replacement doesn't extend the standard warranty coverage of your Pixel 6a. Your warranty will expire on the date it was originally set to expire, regardless of the battery replacement.",
+        "chunk_sha256": "2b87041e9c5ec124e69f1eab39b99693eebadd06dfb9565278a1dae5c7b2d13e"
+      },
+      {
+        "field": "P",
+        "text": "Tip: Before you bring in your phone or mail-in for repair, back up your data. Learn how to back up your data on your Pixel device.",
+        "chunk_sha256": "717ffd7f063c00d49e0e680203add63fb53c201b769035ecd05eb76b5ad0ece7"
+      },
+      {
+        "field": "H3",
+        "text": "Terms and conditions",
+        "chunk_sha256": "c3e3a6edeaa57632bb014df9b9e4ab1c96cc17ee1559778b86183d8867d1403d"
+      },
+      {
+        "field": "P",
+        "text": "Individual end users will have one year from the initial software release on July 8, 2025 to register and make a choice of one of the support options, which may vary by country of purchase, location, and warranty status. After July 8, 2026, these support options will no longer be available.",
+        "chunk_sha256": "7bd41030656532a4d8679a0139019a9d26dfaf89546f361a133a50a3b5292b1a"
+      },
+      {
+        "field": "P",
+        "text": "The options above are available exclusively for individual end-user consumers of Impacted Devices only (retailers, wholesalers, or owners of bulk devices other than for personal use are not eligible) that were purchased by or on behalf of that individual consumer prior to July 2, 2025. Eligibility for these specific support options may be affected by the original terms of sale. There is one support option per device after eligibility is confirmed.",
+        "chunk_sha256": "333d4c70d7f9e496e31e2a959550451139e126a30e46e461c7c19253c0a00321"
+      },
+      {
+        "field": "P",
+        "text": "Proof of ownership may be required when claiming your support option. Support options may not be available in all countries, as required by law. Certain support options may only be available to individuals who have reached the age of majority in their country or state of residence. You may be required to confirm that you are 18 years of age or older to redeem these specific options. Support options cannot be changed once your selection has been processed.",
+        "chunk_sha256": "2a14c763e4f18e01fe14ac14e6f5e119539253fe9ed0d59fb7988b8ecf17a341"
+      },
+      {
+        "field": "P",
+        "text": "This Pixel 6a Battery Performance Program provides rights separate to rights provided to you by statutory law in the country where you purchased the device. Those statutory rights are not restricted by this program. If available to you, you may alternatively make a claim pursuant to those rights.",
+        "chunk_sha256": "00bf5581c1679441569679636a40ddb6217628faed2054158a56420cf4e86488"
+      },
+      {
+        "field": "P",
+        "text": "Google retains the right to modify these Terms and Conditions at any time. Additional details regarding this program are provided in the frequently asked questions below.",
+        "chunk_sha256": "4da0f26808616af6943b525f1b97330e511315bd85d587a99702365583ce8d3b"
+      },
+      {
+        "field": "H2",
+        "text": "Frequently asked questions",
+        "chunk_sha256": "e956a9404b467e6b372e082d28cb9d4710af764c2fa5e56a415211e12166be0e"
+      },
+      {
+        "field": "P",
+        "text": "Find your phone model in Settings > About phone > Model.",
+        "chunk_sha256": "a620068d742b2f56fed57c6ac1cf8456389cdd0d91444d2634a993f317917853"
+      },
+      {
+        "field": "P",
+        "text": "Important: Not all Pixel 6a devices are impacted by the battery health features and eligible for support options.",
+        "chunk_sha256": "16aea587fd8ff7400510631e0dfdcea9bf1f599be7988e1b00f57fa79110f265"
+      },
+      {
+        "field": "P",
+        "text": "If you choose to request one battery replacement at no charge, eligible Pixel 6a devices can be taken to walk-in repair centers in the United States, Canada, United Kingdom, Germany, Singapore, Japan, and India.",
+        "chunk_sha256": "e6c03764608f8c7752ffd72b320daa197edb601a20ff1ee95cf8becbb9fff805"
+      },
+      {
+        "field": "P",
+        "text": "We recommend that you contact the walk-in repair location ahead of time and schedule an appointment. If you are in the United States or India, mail-in repair may also be available. We may send you a special box for mail-in repair. Battery replacement is only available at eligible locations and only while battery supplies last. Additional battery replacement capability in Japan, France, some other parts of the rest of Europe, and Australia is coming soon.",
+        "chunk_sha256": "fbf7d1333da2595aeaea2a8b748b9a4fc47f62dc09fe77b35b3721baeb0518d8"
+      },
+      {
+        "field": "P",
+        "text": "You will not be required to return your device. You can continue to use your Pixel 6a or you can dispose of it responsibly. For more information on recycling your phone, visit g.co/pixel/recycle.",
+        "chunk_sha256": "702ec66f0ae36b907c48afd2876936c73e2899d22de0f8e16b52a98e56a0777d"
+      },
+      {
+        "field": "P",
+        "text": "Yes, you can continue to charge your Pixel 6a as before. As with all devices, use best practices for battery health and charging. Learn more about how to maximize your battery health.",
+        "chunk_sha256": "1cb19874ee4e06707e3c550210e27a6dc57aad4853bf4f463ef79fad35c48d32"
+      },
+      {
+        "field": "P",
+        "text": "Place your device in a well-ventilated area when charging or in-use. You can find additional safety-related information here or on your Pixel 6a at Settings > About phone > Safety & regulatory manual.",
+        "chunk_sha256": "f131aaa86bc7696bc806a8429e9f3d5bf2123f15728430df8c2a9369722d2a3e"
+      },
+      {
+        "field": "P",
+        "text": "Impacted Devices that qualify and receive a battery replacement will be able to request future mail-in repair service where available.",
+        "chunk_sha256": "23de2f872f63fabf7bc05b520d0dc45a8303190345f540a050e783cada4600a6"
+      },
+      {
+        "field": "P",
+        "text": "If you have an Impacted Device and claim a support option other than a battery replacement, that device will not qualify for future mail-in repair service but can still receive other non-mail-in repair services, unrelated to this program, where available.",
+        "chunk_sha256": "1854b41bf982d8d2e3d41cca008ba1a480004270d4e606aeaf5fa53a44ba8ec1"
+      },
+      {
+        "field": "P",
+        "text": "Yes. For Impacted Devices the battery management features that address battery overheating will remain inactive and only activate after 400 charge cycles. If your device is an Impacted Device but has fewer than 400 cycles, these specific features are not yet needed.",
+        "chunk_sha256": "b34c7d0b7976f1953481432262e00e844f1e64fff0213b2d90ce78c1ddf7e429"
+      }
+    ]
+  },
+  {
+    "source_id": "pixel_4a",
+    "publisher": "Google",
+    "source_type": "MANUFACTURER_SERVICE_PROGRAM",
+    "model": "Pixel 4a",
+    "published_at": "2025-01-08",
+    "official_url": "https://support.google.com/pixelphone/answer/15701861?hl=en",
+    "retrieved_at_utc": "2026-11-11T16:07:52.805982+00:00",
+    "source_sha256": "dd6a6649e25892132b09af175ac3f6f5175843285950b9e20137471b67667aa1",
+    "chunks": [
+      {
+        "field": "H1",
+        "text": "Pixel 4a Battery Performance Program",
+        "chunk_sha256": "1cb928e02a32f18193547ac554b7179a6e89ce2f9486fe93155894242682d937"
+      },
+      {
+        "field": "H2",
+        "text": "Summary of program",
+        "chunk_sha256": "2879b0591745026dfe49ba73c14ec357f1e90c91b5b3c5e37ea5ad634373012d"
+      },
+      {
+        "field": "P",
+        "text": "Google has determined that certain Pixel 4a phones require a software update to improve the stability of their battery’s performance. An automatic update to Android 13 will roll out to all Pixel 4a devices starting January 8, 2025. For some devices (“Impacted Devices”), the software update reduces available battery capacity and impacts charging performance. Not all Pixel 4a devices are impacted by the reduction in battery capacity and charging performance, therefore if your device was not impacted the battery will perform the same as before the software update.",
+        "chunk_sha256": "32e83fdc59f135bbf28ca3cce8980e7907efbad24af4dd2f463e3b526d45c48b"
+      },
+      {
+        "field": "P",
+        "text": "Pixel phones, like other smartphones on the market, use rechargeable lithium-ion batteries—and these batteries are consumable components that may experience performance, capacity, or runtime degradation as they are used. That’s why we recommend that you consider replacing your battery if you notice a decrease in your battery’s capacity or runtime.",
+        "chunk_sha256": "41a45639a23cf9f98a7d392b223e14a9fbbcf386232b1784a3ae8adf4b113f29"
+      },
+      {
+        "field": "P",
+        "text": "From January 8, 2025, Pixel 4a devices will receive an automatic software update to Android 13. After the software update is downloaded, your device will restart automatically to apply the update. For some devices (“Impacted Devices”), the update includes new battery management features to improve the stability of your battery’s performance, so the battery may last for shorter periods between charges. Users of Impacted Devices may also notice other changes, like reduced charging performance or changes to how the battery-level indicator on your phone shows your battery capacity.",
+        "chunk_sha256": "e0beeac86b5d349dde8cac1477b3afe0e1d6b4bfbd5735259c4fb2a41f5d8d53"
+      },
+      {
+        "field": "P",
+        "text": "If you own a Pixel 4a, you can manually download the latest software update from January 8, 2025. Otherwise, the software update will be automatically downloaded to your device when the software is released and your device is charged and connected to the internet.",
+        "chunk_sha256": "03e87685b9e8a76243437e39bf5b93557c5f0896b3070ad3ee5231fed5b7cb5a"
+      },
+      {
+        "field": "P",
+        "text": "Not all Pixel 4a devices will experience these changes, the software update does not impact any other Pixel phone models, such as Pixel 4a 5G.",
+        "chunk_sha256": "d2ba35b2e25ed1bf2e09fa55aa680ecd9818f952e3d07cb48f4dcb95a7f1e8ff"
+      },
+      {
+        "field": "P",
+        "text": "January 8, 2026 update: Consistent with the Terms and Conditions announced on January 8, 2025, free battery replacement and other options are no longer available starting on January 8, 2026. Should you have any safety concerns of your Pixel 4a, please contact customer support.",
+        "chunk_sha256": "000e980f27ded05e9df9db6324efe73d07e88c1f2dbf027dc870adfb50888a59"
+      },
+      {
+        "field": "P",
+        "text": "Battery replacement is available at walk-in repair centers in the United States, Canada, United Kingdom, Germany, Singapore, and India. Mail-in repair is also available for customers in the United States. Battery replacement is only available in eligible locations and while battery supplies last. Check your warranty to determine what costs will apply.",
+        "chunk_sha256": "0c5b42d80d27ff3601914893fd93020c88893f92fdb50cd78ad7c31b4360cfe5"
+      },
+      {
+        "field": "P",
+        "text": "You may have statutory rights available to you under laws of the country where you purchased the device. If available to you, you may alternatively make a claim pursuant to those.",
+        "chunk_sha256": "47a6b311dee8d1a96844e2e759241873283ccb965a72f88540c2cb0ccc737a61"
+      },
+      {
+        "field": "P",
+        "text": "Individual end users had one year from the initial software release on January 8, 2025 to register and make a choice of one of the three appeasement options, which may vary by country. As of January 8, 2026, these appeasement options are no longer available.",
+        "chunk_sha256": "21517abafddc1c4ea1ea745e023aced7ca692967e4be82499f281745478930cf"
+      },
+      {
+        "field": "P",
+        "text": "This Pixel 4a Battery Performance Program provides rights separate to rights provided to you by statutory law in the country where you purchased the device. Those statutory rights are in addition to, and not instead of or restricted by, this program.",
+        "chunk_sha256": "041c9a3e83a6be407869d9c6655043ddc3dff5de321466215d22595eb1a36f98"
+      },
+      {
+        "field": "P",
+        "text": "Additional details regarding this program are provided in the frequently asked questions below.",
+        "chunk_sha256": "f817b0e76dfa354b73709ecb8f7089e117b103bab7c7faf3e914d92eb761f2fd"
+      },
+      {
+        "field": "H2",
+        "text": "Frequently asked questions",
+        "chunk_sha256": "e956a9404b467e6b372e082d28cb9d4710af764c2fa5e56a415211e12166be0e"
+      },
+      {
+        "field": "P",
+        "text": "Yes, you can continue to use your Pixel 4a as before. After the software update is applied, you will experience improved stability of battery performance, but battery capacity will be reduced, which may affect runtime. You may also notice other changes, like reduced charging performance or changes to how the battery-level indicator on your phone shows your battery capacity.",
+        "chunk_sha256": "a09b5712c87bbc90bcfd53dc7c6032779ea167b41be503933b73f64e21d3e262"
+      },
+      {
+        "field": "P",
+        "text": "Find your phone model in Settings > About phone > Model. Remember that not all Pixel 4a devices are impacted by the battery health features and eligible for appeasement.",
+        "chunk_sha256": "8d1aaa213ee3c78cc39d7f0d1e5e72ca161e6283658d0656eb7ceb7dc55bb173"
+      },
+      {
+        "field": "P",
+        "text": "The appeasement registration for individual end users ended on January 8, 2026.",
+        "chunk_sha256": "5102d0b7375186e0dcb1ea647f453709f420bafba5e0fd175ef0238c8391be17"
+      },
+      {
+        "field": "P",
+        "text": "If you have registered for the appeasement prior to January 8, 2026, please note that it may take up to 1 week to receive verification that your device is eligible for appeasement and up to 3 weeks for your appeasement request to be processed. We may request additional information to verify your device or registration.",
+        "chunk_sha256": "c7a758885b7bca9129a82f600ce75778638cb24b681189b22c2e279a36101d6f"
+      },
+      {
+        "field": "P",
+        "text": "If you choose to request a battery replacement, eligible Pixel 4a devices can be taken to walk-in repair centers in the United States, Canada, United Kingdom, Germany, France, Australia, Singapore and India. We recommend that you contact the walk-in repair location ahead of time and schedule an appointment. If you are in the United States, mail-in repair may also be available. We will send you a special box for mail-in repair if your device qualifies. Check your warranty to determine what costs will apply.",
+        "chunk_sha256": "51eb56ed55cef939fbc8da47e7928b21843fcd9cf7b91f40e29efccc76c073b9"
+      },
+      {
+        "field": "P",
+        "text": "Important: We will provide a cost estimate before starting repairs. If your device shows out-of-warranty damage—such as a cracked screen, liquid damage, or other physical impact—additional fees may apply. You then have the option to proceed with the repair or have your device returned to you.",
+        "chunk_sha256": "e49546672e4550b8f84234deae41c2b4698c591a788a7b6226bb093592375a26"
+      },
+      {
+        "field": "P",
+        "text": "Battery replacement doesn't extend the standard warranty coverage of your Pixel 4a. Your warranty will expire on the date it was originally set to expire, regardless of the battery replacement.",
+        "chunk_sha256": "43320801be567abb5e0c0ad4e518d11cc207f8c7d97ffb8e7f66584a1b1b4752"
+      },
+      {
+        "field": "P",
+        "text": "Tip: Before you bring in your phone or mail-in for repair, back up your data.",
+        "chunk_sha256": "a4fe4620e8396819dc364f55c8a53901859818a3e0dc651d8c1dec29cf6b9a04"
+      },
+      {
+        "field": "P",
+        "text": "You do not need to stop using your Pixel 4a. Your device will receive the software update from January 8, 2025, or you can manually download the update.",
+        "chunk_sha256": "809d30358054d8309619d76b8c7cbafdc0aea51bf9a01feffff777c80c5b3e2a"
+      },
+      {
+        "field": "P",
+        "text": "Follow local transportation guidance as usual. In general, rechargeable lithium-ion batteries are allowed in carry-on baggage but are prohibited from checked luggage. Please see the FAA’s PackSafe for Passengers webpage for more information.",
+        "chunk_sha256": "e568a9d53a42a591f491f859f8fcf96cf06372c01c2091f06ccb98c5262b1bc5"
+      },
+      {
+        "field": "P",
+        "text": "Google is no longer selling Pixel 4a, but you can review our current Pixel portfolio here.",
+        "chunk_sha256": "cab56070c3466e0cc5ff9b37ad1d5e1ffe28cbc4de9535a08efba51a34588218"
+      },
+      {
+        "field": "P",
+        "text": "Dispose of your phone, battery, and any accessories in accordance with local regulations. Don't dispose of them in normal household waste. Improper disposal may lead to fire, explosion, and/or other hazards. Don't open, crush, heat above 45°C (113°F), or incinerate. For more information on recycling your phone, visit g.co/pixel/recycle.",
+        "chunk_sha256": "c463c8d73f19bcd056c989fddeb27d05f4e6e81bdad916dd24f2112d86017d43"
+      },
+      {
+        "field": "P",
+        "text": "Yes, you can continue to charge your Pixel 4a as before. As with all devices, use best practices for battery health and charging. Place your device in a well-ventilated area when charging or in-use. You can find additional safety-related information here or on your Pixel 4a at Settings > About phone > Safety & regulatory manual.",
+        "chunk_sha256": "d7e55fa95ba37202a285c5fb4c1afd66b4bb567d0045ed4b261fb38726a13204"
+      }
+    ]
+  },
+  {
+    "source_id": "iphone_14_plus",
+    "publisher": "Apple",
+    "source_type": "MANUFACTURER_SERVICE_PROGRAM",
+    "model": "iPhone 14 Plus",
+    "published_at": "2024-11-01",
+    "official_url": "https://support.apple.com/iphone-14-plus-service-program-for-rear-camera-issue",
+    "retrieved_at_utc": "2026-11-11T16:07:55.705789+00:00",
+    "source_sha256": "f8de7187ac7e4758338bf7c4b86196b8c1e22e72047457be176da7c59f457ac2",
+    "chunks": [
+      {
+        "field": "H1",
+        "text": "iPhone 14 Plus Service Program for Rear Camera Issue",
+        "chunk_sha256": "05750b72b126f5ca2689dc35179af949d1e87c0f212ef10af512bf34a546432b"
+      },
+      {
+        "field": "P",
+        "text": "Apple has determined that the rear camera on a very small percentage of iPhone 14 Plus devices may exhibit no preview. Affected devices were manufactured between April 10, 2023 to April 28, 2024.",
+        "chunk_sha256": "692ed6bd8a7c07597eae291de7df4a9d0c4330a73ee833bf88b9e57808759f09"
+      },
+      {
+        "field": "P",
+        "text": "If your iPhone 14 Plus has exhibited this issue, please use the serial number checker below to see if your device is eligible for this program. If so, Apple or an Apple Authorized Service Provider will provide service, free of charge.",
+        "chunk_sha256": "c89f88b581e859c996a8b8090e3875274697d094249e9255d02893b086f4945c"
+      },
+      {
+        "field": "P",
+        "text": "Please enter your serial number.",
+        "chunk_sha256": "e9c6499fb14bf47e110fd800f3343441f1614b051051cd15b4516c197b10f81a"
+      },
+      {
+        "field": "P",
+        "text": "This is not a valid Apple Product serial number. Please re-enter the number one more time. If you still have problems, contact us.",
+        "chunk_sha256": "804fc3df4dabf846d9b1ab18d936daf0f0a973ef23b85a9f8442f67fc4d3f19a"
+      },
+      {
+        "field": "P",
+        "text": "Finding your serial number is easy. See how.",
+        "chunk_sha256": "7bd62aae0ce3c60768d7980a6c0119d04c1b9f261e23d22b2f10a93e290773eb"
+      },
+      {
+        "field": "P",
+        "text": "Note: No other iPhone models are part of this program.",
+        "chunk_sha256": "c6376e0ba3bcec5e05561b67ef4b4eb40d27f988faaea4a4ec1a750f2f716f69"
+      },
+      {
+        "field": "P",
+        "text": "Choose one of the options below to have your iPhone 14 Plus serviced. Your iPhone will be examined prior to any service to verify that it is eligible for this program.",
+        "chunk_sha256": "70d9faa746b72946edc4fbbcd97ec70acd62bfff135d19ef83597174f0b537ef"
+      },
+      {
+        "field": "P",
+        "text": "Before service, back up your iPhone to iCloud or your computer. Learn more about preparing your iPhone for service.",
+        "chunk_sha256": "076dd0e3bd374c8b29199b04388c4bc3a914524db5b5d5a24de224f58c3530f8"
+      },
+      {
+        "field": "P",
+        "text": "Note: If your iPhone 14 Plus has any damage which impairs the ability to complete the repair, such as a cracked back glass, that issue will need to be resolved prior to the service. In some cases, there may be a cost associated with the additional repair.",
+        "chunk_sha256": "02aa950106995f049c35f0021be7b5c6b08f08de0883ba4234f541debc2c5235"
+      },
+      {
+        "field": "H2",
+        "text": "Additional Information",
+        "chunk_sha256": "9276bb4d881a3858d236125effcddd69f15fcb94aeadcbc7b84b7541b94635c8"
+      },
+      {
+        "field": "P",
+        "text": "Apple may restrict or limit repair to the original country or region of purchase.",
+        "chunk_sha256": "76df8fd83d702ea4d2387c4c4f46fe0f3c0d3703c004cc662192ab1edaf55df5"
+      },
+      {
+        "field": "P",
+        "text": "This worldwide Apple program does not extend the standard warranty coverage of the iPhone 14 Plus.",
+        "chunk_sha256": "150c4047123b0e32b41792054202264eef3c1555b352b3ebc6b66508d372683c"
+      },
+      {
+        "field": "P",
+        "text": "If you believe your iPhone 14 Plus was affected by this issue, and you paid to have your rear camera repaired, you can contact Apple about a refund.",
+        "chunk_sha256": "6d972ab9abc6a30a618fafbf1c51e0cfb212f9c5f7f175db0924dceb609aeff6"
+      },
+      {
+        "field": "P",
+        "text": "The program covers eligible iPhone 14 Plus for three years after the first retail sale of the unit.",
+        "chunk_sha256": "e34ccabd2ed9fe27563f3388db6b5c926c3326a0aec53a2f17672fa77d4c3cee"
+      },
+      {
+        "field": "P",
+        "text": "Information as of 2024-11-01",
+        "chunk_sha256": "7cc55e184484aca46be8aea0a233847f59978fe798cf8a0b59d0dee7e314a5ac"
+      }
+    ]
+  }
+]

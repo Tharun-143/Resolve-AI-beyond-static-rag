@@ -1,0 +1,36 @@
+{
+  "status": "DESCRIPTIVE_QUALITY_WINDOW_COMPARISON",
+  "model": "tfidf_centroid",
+  "validation_2025": {
+    "n": 19,
+    "accuracy": 0.631578947368421,
+    "macro_f1": 0.5907692307692308,
+    "class_support": {
+      "smartphone": 14,
+      "not_smartphone": 5
+    }
+  },
+  "test_2026": {
+    "n": 35,
+    "accuracy": 0.8,
+    "macro_f1": 0.7939444911690496,
+    "class_support": {
+      "smartphone": 22,
+      "not_smartphone": 13
+    }
+  },
+  "observed_accuracy_change_test_minus_validation": 0.16842105263157903,
+  "observed_macro_f1_change_test_minus_validation": 0.2031752603998188,
+  "input_mix_2025_2026_status": {
+    "2025": "NORMAL",
+    "2026": "NORMAL"
+  },
+  "interpretation": "No observed quality decline on these selected cohorts. Validation was used for model choice; the 2026 set is a different targeted sample with different class support. These figures cannot diagnose concept drift or population quality change.",
+  "provenance": {
+    "validation_sha256": "4bef7bbeb3659d91a5266ddfc7933ba3f090b35802d14bde291d723d52fecba8",
+    "test_sha256": "a957b294e1535be97ddae55cf0743c833e3277697503f0e9e458de79c63ebe07",
+    "policy_sha256": "137f9b87efde8e4b0493949fdad859ca8c5eb8fec11a903307358b469f6b387c",
+    "split_sha256": "864e1845f7b5fe2628a9542bcd376ba90343f25ecda8bafebb3f2c213b2fa42f",
+    "drift_report_sha256": "6bd43a801d3b085b665538e26ce439c24ad8f5ed301596b8ebb38e5405c341ff"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "status": "FROZEN_TRAINED_ARTIFACT",
+  "artifact": "eligibility_tfidf_centroid_20261111.json",
+  "sha256": "628a71c5751026b28a62c10f523186edf3e2fb6b40c6cc3f0d4befb2b35ceb3c",
+  "train_n": 62,
+  "scope": "smartphone_handset_eligibility",
+  "limitation": "Weights trained on a selected single-reviewer subset; scores are not probabilities."
+}
